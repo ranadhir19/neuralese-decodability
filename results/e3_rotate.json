@@ -1,0 +1,28 @@
+{
+ "layer": 8,
+ "n": 4200,
+ "probes": {
+  "noun_class": {
+   "original": 1.0,
+   "rotated": 1.0,
+   "chance_majority": 0.6519047619047619
+  },
+  "number": {
+   "original": 0.9787591348669243,
+   "rotated": 0.9787591348669243,
+   "chance_majority": 0.5933333333333334
+  },
+  "colour": {
+   "original": 1.0,
+   "rotated": 1.0,
+   "chance_majority": 0.17238095238095238
+  }
+ },
+ "transfer": {
+  "mean_best_jaccard": 0.5091745133072976,
+  "median_best_jaccard": 0.48148148148148145,
+  "frac_dims_jaccard_ge_0.5": 0.4270833333333333,
+  "mean_max_abs_corr": 0.7222513686556645,
+  "chance_jaccard_approx": 0.004761904761904762
+ }
+}

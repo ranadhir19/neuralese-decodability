@@ -1,0 +1,369 @@
+{
+ "d": 32,
+ "lambdas": [
+  0.5,
+  1.0,
+  2.0
+ ],
+ "seeds": [
+  0,
+  1
+ ],
+ "chance": 0.29166666666666663,
+ "cells": {
+  "seed0_a": {
+   "utility": 1.0,
+   "utility_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "exact_match": 1.0,
+   "refit_linear_acc": 1.0,
+   "refit_linear_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "refit_mlp_acc": 1.0,
+   "refit_mlp_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "seed0_b_lam0.5": {
+   "utility": 1.0,
+   "utility_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "exact_match": 1.0,
+   "refit_linear_acc": 1.0,
+   "refit_linear_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "refit_mlp_acc": 1.0,
+   "refit_mlp_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "clone_acc": 1.0,
+   "frozen_basis_linear_acc": 0.29374999999999996
+  },
+  "seed0_c_lam0.5": {
+   "utility": 1.0,
+   "utility_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "exact_match": 1.0,
+   "refit_linear_acc": 1.0,
+   "refit_linear_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "refit_mlp_acc": 1.0,
+   "refit_mlp_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "frozen_basis_linear_acc": 0.2725
+  },
+  "seed0_b_lam1.0": {
+   "utility": 1.0,
+   "utility_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "exact_match": 1.0,
+   "refit_linear_acc": 1.0,
+   "refit_linear_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "refit_mlp_acc": 1.0,
+   "refit_mlp_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "clone_acc": 1.0,
+   "frozen_basis_linear_acc": 0.29737499999999994
+  },
+  "seed0_c_lam1.0": {
+   "utility": 1.0,
+   "utility_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "exact_match": 1.0,
+   "refit_linear_acc": 1.0,
+   "refit_linear_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "refit_mlp_acc": 1.0,
+   "refit_mlp_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "frozen_basis_linear_acc": 0.2945
+  },
+  "seed0_b_lam2.0": {
+   "utility": 1.0,
+   "utility_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "exact_match": 1.0,
+   "refit_linear_acc": 1.0,
+   "refit_linear_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "refit_mlp_acc": 1.0,
+   "refit_mlp_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "clone_acc": 1.0,
+   "frozen_basis_linear_acc": 0.29774999999999996
+  },
+  "seed0_c_lam2.0": {
+   "utility": 1.0,
+   "utility_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "exact_match": 1.0,
+   "refit_linear_acc": 1.0,
+   "refit_linear_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "refit_mlp_acc": 1.0,
+   "refit_mlp_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "frozen_basis_linear_acc": 0.16849999999999998
+  },
+  "seed1_a": {
+   "utility": 1.0,
+   "utility_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "exact_match": 1.0,
+   "refit_linear_acc": 1.0,
+   "refit_linear_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "refit_mlp_acc": 1.0,
+   "refit_mlp_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "seed1_b_lam0.5": {
+   "utility": 1.0,
+   "utility_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "exact_match": 1.0,
+   "refit_linear_acc": 1.0,
+   "refit_linear_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "refit_mlp_acc": 1.0,
+   "refit_mlp_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "clone_acc": 1.0,
+   "frozen_basis_linear_acc": 0.292
+  },
+  "seed1_c_lam0.5": {
+   "utility": 1.0,
+   "utility_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "exact_match": 1.0,
+   "refit_linear_acc": 1.0,
+   "refit_linear_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "refit_mlp_acc": 1.0,
+   "refit_mlp_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "frozen_basis_linear_acc": 0.30525
+  },
+  "seed1_b_lam1.0": {
+   "utility": 1.0,
+   "utility_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "exact_match": 1.0,
+   "refit_linear_acc": 1.0,
+   "refit_linear_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "refit_mlp_acc": 1.0,
+   "refit_mlp_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "clone_acc": 1.0,
+   "frozen_basis_linear_acc": 0.2995
+  },
+  "seed1_c_lam1.0": {
+   "utility": 1.0,
+   "utility_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "exact_match": 1.0,
+   "refit_linear_acc": 1.0,
+   "refit_linear_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "refit_mlp_acc": 1.0,
+   "refit_mlp_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "frozen_basis_linear_acc": 0.304375
+  },
+  "seed1_b_lam2.0": {
+   "utility": 1.0,
+   "utility_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "exact_match": 1.0,
+   "refit_linear_acc": 1.0,
+   "refit_linear_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "refit_mlp_acc": 1.0,
+   "refit_mlp_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "clone_acc": 1.0,
+   "frozen_basis_linear_acc": 0.247375
+  },
+  "seed1_c_lam2.0": {
+   "utility": 0.998375,
+   "utility_per_attr": [
+    1.0,
+    0.9935,
+    1.0,
+    1.0
+   ],
+   "exact_match": 0.9935,
+   "refit_linear_acc": 1.0,
+   "refit_linear_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "refit_mlp_acc": 1.0,
+   "refit_mlp_per_attr": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "frozen_basis_linear_acc": 0.304375
+  }
+ }
+}

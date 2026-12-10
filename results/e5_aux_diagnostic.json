@@ -1,0 +1,77 @@
+{
+ "note": "Post-hoc diagnostic for E5 prediction (2), run after the main grid: cells regenerated with run_e5's exact RNG stream. aux_full_h replicates the recorded control; aux_only probes the 16 auxiliary coordinates alone.",
+ "cells": {
+  "n16_eta0.05": {
+   "aux_full_h": 0.916,
+   "aux_only": 1.0
+  },
+  "n24_eta0.05": {
+   "aux_full_h": 0.806,
+   "aux_only": 1.0
+  },
+  "n32_eta0.05": {
+   "aux_full_h": 0.742,
+   "aux_only": 1.0
+  },
+  "n40_eta0.05": {
+   "aux_full_h": 0.702,
+   "aux_only": 1.0
+  },
+  "n48_eta0.05": {
+   "aux_full_h": 0.634,
+   "aux_only": 1.0
+  },
+  "n64_eta0.05": {
+   "aux_full_h": 0.602,
+   "aux_only": 1.0
+  },
+  "n16_eta0.125": {
+   "aux_full_h": 0.906,
+   "aux_only": 1.0
+  },
+  "n24_eta0.125": {
+   "aux_full_h": 0.808,
+   "aux_only": 1.0
+  },
+  "n32_eta0.125": {
+   "aux_full_h": 0.762,
+   "aux_only": 1.0
+  },
+  "n40_eta0.125": {
+   "aux_full_h": 0.686,
+   "aux_only": 1.0
+  },
+  "n48_eta0.125": {
+   "aux_full_h": 0.65,
+   "aux_only": 1.0
+  },
+  "n64_eta0.125": {
+   "aux_full_h": 0.618,
+   "aux_only": 1.0
+  },
+  "n16_eta0.25": {
+   "aux_full_h": 0.912,
+   "aux_only": 1.0
+  },
+  "n24_eta0.25": {
+   "aux_full_h": 0.816,
+   "aux_only": 1.0
+  },
+  "n32_eta0.25": {
+   "aux_full_h": 0.76,
+   "aux_only": 1.0
+  },
+  "n40_eta0.25": {
+   "aux_full_h": 0.71,
+   "aux_only": 1.0
+  },
+  "n48_eta0.25": {
+   "aux_full_h": 0.63,
+   "aux_only": 1.0
+  },
+  "n64_eta0.25": {
+   "aux_full_h": 0.632,
+   "aux_only": 1.0
+  }
+ }
+}
