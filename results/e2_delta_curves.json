@@ -1,0 +1,7484 @@
+{
+ "iii": {
+  "pythia-160m->gpt2": {
+   "animal_identity": {
+    "n": 1462,
+    "n_train": 1166,
+    "n_test": 296,
+    "layers": {
+     "2->2": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 0.0033783783783783786,
+      "anchors_0_distmatch": 1.0,
+      "anchors_10_ridge": 0.8862612612612613,
+      "anchors_10_ridge_draws": [
+       1.0,
+       0.8345,
+       0.8243
+      ],
+      "anchors_10_procrustes": 0.8862612612612613,
+      "anchors_10_procrustes_draws": [
+       1.0,
+       0.8345,
+       0.8243
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 2,
+      "layer_tgt": 2
+     },
+     "4->4": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 0.010135135135135136,
+      "anchors_0_distmatch": 0.4831081081081081,
+      "anchors_10_ridge": 0.8862612612612613,
+      "anchors_10_ridge_draws": [
+       1.0,
+       0.8345,
+       0.8243
+      ],
+      "anchors_10_procrustes": 0.8862612612612613,
+      "anchors_10_procrustes_draws": [
+       1.0,
+       0.8345,
+       0.8243
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 4,
+      "layer_tgt": 4
+     },
+     "6->6": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 0.05067567567567568,
+      "anchors_0_distmatch": 0.16891891891891891,
+      "anchors_10_ridge": 0.8862612612612613,
+      "anchors_10_ridge_draws": [
+       1.0,
+       0.8345,
+       0.8243
+      ],
+      "anchors_10_procrustes": 0.8862612612612613,
+      "anchors_10_procrustes_draws": [
+       1.0,
+       0.8345,
+       0.8243
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 6,
+      "layer_tgt": 6
+     },
+     "8->8": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 0.17567567567567569,
+      "anchors_0_distmatch": 0.34121621621621623,
+      "anchors_10_ridge": 0.8862612612612613,
+      "anchors_10_ridge_draws": [
+       1.0,
+       0.8345,
+       0.8243
+      ],
+      "anchors_10_procrustes": 0.8862612612612613,
+      "anchors_10_procrustes_draws": [
+       1.0,
+       0.8345,
+       0.8243
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 8,
+      "layer_tgt": 8
+     },
+     "10->10": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 0.16554054054054054,
+      "anchors_0_distmatch": 0.48986486486486486,
+      "anchors_10_ridge": 0.875,
+      "anchors_10_ridge_draws": [
+       1.0,
+       0.8345,
+       0.7905
+      ],
+      "anchors_10_procrustes": 0.8524774774774775,
+      "anchors_10_procrustes_draws": [
+       1.0,
+       0.8345,
+       0.723
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 10,
+      "layer_tgt": 10
+     },
+     "12->12": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 0.30405405405405406,
+      "anchors_0_distmatch": 0.14527027027027026,
+      "anchors_10_ridge": 0.8085585585585585,
+      "anchors_10_ridge_draws": [
+       0.9797,
+       0.8108,
+       0.6351
+      ],
+      "anchors_10_procrustes": 0.7894144144144143,
+      "anchors_10_procrustes_draws": [
+       0.9764,
+       0.777,
+       0.6149
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 0.9324324324324325,
+      "anchors_50_procrustes_draws": [
+       0.9291,
+       0.9932,
+       0.875
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 0.9774774774774775,
+      "anchors_100_procrustes_draws": [
+       0.9662,
+       0.9966,
+       0.9696
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 0.983108108108108,
+      "anchors_500_procrustes_draws": [
+       0.9764,
+       0.9966,
+       0.9764
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 0.9864864864864865,
+      "anchors_all_procrustes_draws": [
+       0.9865
+      ],
+      "layer_src": 12,
+      "layer_tgt": 12
+     }
+    }
+   },
+   "colour": {
+    "n": 4200,
+    "n_train": 3249,
+    "n_test": 951,
+    "layers": {
+     "2->2": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 0.33753943217665616,
+      "anchors_0_distmatch": 1.0,
+      "anchors_10_ridge": 0.7837364178058185,
+      "anchors_10_ridge_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_10_procrustes": 0.7837364178058185,
+      "anchors_10_procrustes_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 2,
+      "layer_tgt": 2
+     },
+     "4->4": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 0.1587802313354364,
+      "anchors_0_distmatch": 0.32597266035751843,
+      "anchors_10_ridge": 0.7837364178058185,
+      "anchors_10_ridge_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_10_procrustes": 0.7837364178058185,
+      "anchors_10_procrustes_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 4,
+      "layer_tgt": 4
+     },
+     "6->6": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 0.1587802313354364,
+      "anchors_0_distmatch": 0.48475289169295477,
+      "anchors_10_ridge": 0.7837364178058185,
+      "anchors_10_ridge_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_10_procrustes": 0.7837364178058185,
+      "anchors_10_procrustes_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 6,
+      "layer_tgt": 6
+     },
+     "8->8": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 0.3270241850683491,
+      "anchors_0_distmatch": 0.1587802313354364,
+      "anchors_10_ridge": 0.7837364178058185,
+      "anchors_10_ridge_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_10_procrustes": 0.7837364178058185,
+      "anchors_10_procrustes_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 8,
+      "layer_tgt": 8
+     },
+     "10->10": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 0.1587802313354364,
+      "anchors_0_distmatch": 0.0,
+      "anchors_10_ridge": 0.7837364178058185,
+      "anchors_10_ridge_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_10_procrustes": 0.7837364178058185,
+      "anchors_10_procrustes_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 10,
+      "layer_tgt": 10
+     },
+     "12->12": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 0.1608832807570978,
+      "anchors_0_distmatch": 0.0,
+      "anchors_10_ridge": 0.7837364178058185,
+      "anchors_10_ridge_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_10_procrustes": 0.7837364178058185,
+      "anchors_10_procrustes_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 12,
+      "layer_tgt": 12
+     }
+    }
+   },
+   "number": {
+    "n": 4200,
+    "n_train": 3249,
+    "n_test": 951,
+    "layers": {
+     "2->2": {
+      "ceiling_src": 0.9894847528916929,
+      "ceiling_tgt": 0.9894847528916929,
+      "cross_raw": 0.4027339642481598,
+      "anchors_0_distmatch": 0.47003154574132494,
+      "anchors_10_ridge": 0.8738170347003154,
+      "anchors_10_ridge_draws": [
+       0.8013,
+       0.9306,
+       0.8896
+      ],
+      "anchors_10_procrustes": 0.822993340343498,
+      "anchors_10_procrustes_draws": [
+       0.8013,
+       0.8381,
+       0.8297
+      ],
+      "anchors_50_ridge": 0.9894847528916929,
+      "anchors_50_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_50_procrustes": 0.9894847528916929,
+      "anchors_50_procrustes_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_100_ridge": 0.9894847528916929,
+      "anchors_100_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_100_procrustes": 0.9894847528916929,
+      "anchors_100_procrustes_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_ridge": 0.9894847528916929,
+      "anchors_500_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_procrustes": 0.9894847528916929,
+      "anchors_500_procrustes_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_all_ridge": 0.9894847528916929,
+      "anchors_all_ridge_draws": [
+       0.9895
+      ],
+      "anchors_all_procrustes": 0.9894847528916929,
+      "anchors_all_procrustes_draws": [
+       0.9895
+      ],
+      "layer_src": 2,
+      "layer_tgt": 2
+     },
+     "4->4": {
+      "ceiling_src": 0.9894847528916929,
+      "ceiling_tgt": 0.9894847528916929,
+      "cross_raw": 0.41430073606729756,
+      "anchors_0_distmatch": 0.5226077812828601,
+      "anchors_10_ridge": 0.956186470382054,
+      "anchors_10_ridge_draws": [
+       0.9232,
+       0.9779,
+       0.9674
+      ],
+      "anchors_10_procrustes": 0.8633017875920084,
+      "anchors_10_procrustes_draws": [
+       0.8528,
+       0.9106,
+       0.8265
+      ],
+      "anchors_50_ridge": 0.9894847528916929,
+      "anchors_50_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_50_procrustes": 0.9856291622853136,
+      "anchors_50_procrustes_draws": [
+       0.9895,
+       0.9895,
+       0.9779
+      ],
+      "anchors_100_ridge": 0.9894847528916929,
+      "anchors_100_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_100_procrustes": 0.9880827199439186,
+      "anchors_100_procrustes_draws": [
+       0.9895,
+       0.9895,
+       0.9853
+      ],
+      "anchors_500_ridge": 0.9894847528916929,
+      "anchors_500_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_procrustes": 0.9894847528916929,
+      "anchors_500_procrustes_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_all_ridge": 0.9894847528916929,
+      "anchors_all_ridge_draws": [
+       0.9895
+      ],
+      "anchors_all_procrustes": 0.9894847528916929,
+      "anchors_all_procrustes_draws": [
+       0.9895
+      ],
+      "layer_src": 4,
+      "layer_tgt": 4
+     },
+     "6->6": {
+      "ceiling_src": 0.9894847528916929,
+      "ceiling_tgt": 0.9894847528916929,
+      "cross_raw": 0.4027339642481598,
+      "anchors_0_distmatch": 0.4931650893796004,
+      "anchors_10_ridge": 0.9737118822292324,
+      "anchors_10_ridge_draws": [
+       0.9769,
+       0.9895,
+       0.9548
+      ],
+      "anchors_10_procrustes": 0.9148264984227129,
+      "anchors_10_procrustes_draws": [
+       0.8717,
+       0.9264,
+       0.9464
+      ],
+      "anchors_50_ridge": 0.9894847528916929,
+      "anchors_50_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_50_procrustes": 0.9894847528916929,
+      "anchors_50_procrustes_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_100_ridge": 0.9894847528916929,
+      "anchors_100_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_100_procrustes": 0.9894847528916929,
+      "anchors_100_procrustes_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_ridge": 0.9894847528916929,
+      "anchors_500_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_procrustes": 0.9894847528916929,
+      "anchors_500_procrustes_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_all_ridge": 0.9894847528916929,
+      "anchors_all_ridge_draws": [
+       0.9895
+      ],
+      "anchors_all_procrustes": 0.9894847528916929,
+      "anchors_all_procrustes_draws": [
+       0.9895
+      ],
+      "layer_src": 6,
+      "layer_tgt": 6
+     },
+     "8->8": {
+      "ceiling_src": 0.9894847528916929,
+      "ceiling_tgt": 0.9894847528916929,
+      "cross_raw": 0.3512092534174553,
+      "anchors_0_distmatch": 0.7907465825446898,
+      "anchors_10_ridge": 0.9894847528916929,
+      "anchors_10_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_10_procrustes": 0.9477742726954084,
+      "anchors_10_procrustes_draws": [
+       0.9253,
+       0.9359,
+       0.9821
+      ],
+      "anchors_50_ridge": 0.9894847528916929,
+      "anchors_50_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_50_procrustes": 0.9831756046267087,
+      "anchors_50_procrustes_draws": [
+       0.9895,
+       0.9895,
+       0.9706
+      ],
+      "anchors_100_ridge": 0.9894847528916929,
+      "anchors_100_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_100_procrustes": 0.9880827199439186,
+      "anchors_100_procrustes_draws": [
+       0.9895,
+       0.9895,
+       0.9853
+      ],
+      "anchors_500_ridge": 0.9894847528916929,
+      "anchors_500_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_procrustes": 0.9894847528916929,
+      "anchors_500_procrustes_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_all_ridge": 0.9894847528916929,
+      "anchors_all_ridge_draws": [
+       0.9895
+      ],
+      "anchors_all_procrustes": 0.9894847528916929,
+      "anchors_all_procrustes_draws": [
+       0.9895
+      ],
+      "layer_src": 8,
+      "layer_tgt": 8
+     },
+     "10->10": {
+      "ceiling_src": 0.9894847528916929,
+      "ceiling_tgt": 0.9894847528916929,
+      "cross_raw": 0.4027339642481598,
+      "anchors_0_distmatch": 0.5383806519453207,
+      "anchors_10_ridge": 0.9894847528916929,
+      "anchors_10_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_10_procrustes": 0.9645986680686996,
+      "anchors_10_procrustes_draws": [
+       0.9474,
+       0.9569,
+       0.9895
+      ],
+      "anchors_50_ridge": 0.9894847528916929,
+      "anchors_50_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_50_procrustes": 0.9880827199439186,
+      "anchors_50_procrustes_draws": [
+       0.9895,
+       0.9895,
+       0.9853
+      ],
+      "anchors_100_ridge": 0.9880827199439186,
+      "anchors_100_ridge_draws": [
+       0.9895,
+       0.9853,
+       0.9895
+      ],
+      "anchors_100_procrustes": 0.9894847528916929,
+      "anchors_100_procrustes_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_ridge": 0.9894847528916929,
+      "anchors_500_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_procrustes": 0.9894847528916929,
+      "anchors_500_procrustes_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_all_ridge": 0.9894847528916929,
+      "anchors_all_ridge_draws": [
+       0.9895
+      ],
+      "anchors_all_procrustes": 0.9894847528916929,
+      "anchors_all_procrustes_draws": [
+       0.9895
+      ],
+      "layer_src": 10,
+      "layer_tgt": 10
+     },
+     "12->12": {
+      "ceiling_src": 0.9894847528916929,
+      "ceiling_tgt": 0.9894847528916929,
+      "cross_raw": 0.5972660357518401,
+      "anchors_0_distmatch": 0.7739221871713985,
+      "anchors_10_ridge": 0.9793200140203294,
+      "anchors_10_ridge_draws": [
+       0.9895,
+       0.9779,
+       0.9706
+      ],
+      "anchors_10_procrustes": 0.935856992639327,
+      "anchors_10_procrustes_draws": [
+       0.9548,
+       0.9117,
+       0.9411
+      ],
+      "anchors_50_ridge": 0.9894847528916929,
+      "anchors_50_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_50_procrustes": 0.9362075008762706,
+      "anchors_50_procrustes_draws": [
+       0.9411,
+       0.9369,
+       0.9306
+      ],
+      "anchors_100_ridge": 0.9880827199439186,
+      "anchors_100_ridge_draws": [
+       0.9895,
+       0.9853,
+       0.9895
+      ],
+      "anchors_100_procrustes": 0.9263932702418507,
+      "anchors_100_procrustes_draws": [
+       0.9075,
+       0.9411,
+       0.9306
+      ],
+      "anchors_500_ridge": 0.9894847528916929,
+      "anchors_500_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_procrustes": 0.9400630914826499,
+      "anchors_500_procrustes_draws": [
+       0.9411,
+       0.9432,
+       0.9359
+      ],
+      "anchors_all_ridge": 0.9894847528916929,
+      "anchors_all_ridge_draws": [
+       0.9895
+      ],
+      "anchors_all_procrustes": 0.9295478443743428,
+      "anchors_all_procrustes_draws": [
+       0.9295
+      ],
+      "layer_src": 12,
+      "layer_tgt": 12
+     }
+    }
+   },
+   "sentiment": {
+    "n": 2872,
+    "n_train": 2010,
+    "n_test": 862,
+    "layers": {
+     "2->2": {
+      "ceiling_src": 0.6496519721577726,
+      "ceiling_tgt": 0.6890951276102089,
+      "cross_raw": 0.46403712296983757,
+      "anchors_0_distmatch": 0.46867749419953597,
+      "anchors_10_ridge": 0.5491105955143079,
+      "anchors_10_ridge_draws": [
+       0.5557,
+       0.5012,
+       0.5905
+      ],
+      "anchors_10_procrustes": 0.5301624129930395,
+      "anchors_10_procrustes_draws": [
+       0.507,
+       0.5406,
+       0.5429
+      ],
+      "anchors_50_ridge": 0.5924207269914926,
+      "anchors_50_ridge_draws": [
+       0.5916,
+       0.6009,
+       0.5847
+      ],
+      "anchors_50_procrustes": 0.5436968290796597,
+      "anchors_50_procrustes_draws": [
+       0.5278,
+       0.5464,
+       0.5568
+      ],
+      "anchors_100_ridge": 0.6171693735498841,
+      "anchors_100_ridge_draws": [
+       0.5905,
+       0.6462,
+       0.6148
+      ],
+      "anchors_100_procrustes": 0.5645784996133024,
+      "anchors_100_procrustes_draws": [
+       0.5487,
+       0.58,
+       0.565
+      ],
+      "anchors_500_ridge": 0.6481051817478732,
+      "anchors_500_ridge_draws": [
+       0.6404,
+       0.6462,
+       0.6578
+      ],
+      "anchors_500_procrustes": 0.6105955143078113,
+      "anchors_500_procrustes_draws": [
+       0.5998,
+       0.623,
+       0.609
+      ],
+      "anchors_all_ridge": 0.6496519721577726,
+      "anchors_all_ridge_draws": [
+       0.6497
+      ],
+      "anchors_all_procrustes": 0.6461716937354989,
+      "anchors_all_procrustes_draws": [
+       0.6462
+      ],
+      "layer_src": 2,
+      "layer_tgt": 2
+     },
+     "4->4": {
+      "ceiling_src": 0.6844547563805105,
+      "ceiling_tgt": 0.7250580046403712,
+      "cross_raw": 0.5394431554524362,
+      "anchors_0_distmatch": 0.5092807424593968,
+      "anchors_10_ridge": 0.5479505027068832,
+      "anchors_10_ridge_draws": [
+       0.5371,
+       0.5267,
+       0.58
+      ],
+      "anchors_10_procrustes": 0.5050270688321733,
+      "anchors_10_procrustes_draws": [
+       0.4826,
+       0.5012,
+       0.5313
+      ],
+      "anchors_50_ridge": 0.5955143078112916,
+      "anchors_50_ridge_draws": [
+       0.594,
+       0.5858,
+       0.6067
+      ],
+      "anchors_50_procrustes": 0.5266821345707656,
+      "anchors_50_procrustes_draws": [
+       0.5128,
+       0.5302,
+       0.5371
+      ],
+      "anchors_100_ridge": 0.631477184841454,
+      "anchors_100_ridge_draws": [
+       0.5998,
+       0.6427,
+       0.652
+      ],
+      "anchors_100_procrustes": 0.5603248259860788,
+      "anchors_100_procrustes_draws": [
+       0.5754,
+       0.5742,
+       0.5313
+      ],
+      "anchors_500_ridge": 0.6620262954369682,
+      "anchors_500_ridge_draws": [
+       0.6566,
+       0.6485,
+       0.681
+      ],
+      "anchors_500_procrustes": 0.6156225831399845,
+      "anchors_500_procrustes_draws": [
+       0.6172,
+       0.6067,
+       0.623
+      ],
+      "anchors_all_ridge": 0.7099767981438515,
+      "anchors_all_ridge_draws": [
+       0.71
+      ],
+      "anchors_all_procrustes": 0.6148491879350348,
+      "anchors_all_procrustes_draws": [
+       0.6148
+      ],
+      "layer_src": 4,
+      "layer_tgt": 4
+     },
+     "6->6": {
+      "ceiling_src": 0.7308584686774942,
+      "ceiling_tgt": 0.7563805104408353,
+      "cross_raw": 0.5406032482598608,
+      "anchors_0_distmatch": 0.5406032482598608,
+      "anchors_10_ridge": 0.5494972931167826,
+      "anchors_10_ridge_draws": [
+       0.5592,
+       0.5081,
+       0.5812
+      ],
+      "anchors_10_procrustes": 0.5278422273781902,
+      "anchors_10_procrustes_draws": [
+       0.507,
+       0.58,
+       0.4965
+      ],
+      "anchors_50_ridge": 0.6194895591647333,
+      "anchors_50_ridge_draws": [
+       0.6172,
+       0.623,
+       0.6183
+      ],
+      "anchors_50_procrustes": 0.5413766434648105,
+      "anchors_50_procrustes_draws": [
+       0.5418,
+       0.5336,
+       0.5487
+      ],
+      "anchors_100_ridge": 0.663186388244393,
+      "anchors_100_ridge_draws": [
+       0.6334,
+       0.674,
+       0.6821
+      ],
+      "anchors_100_procrustes": 0.5877803557617942,
+      "anchors_100_procrustes_draws": [
+       0.5847,
+       0.6032,
+       0.5754
+      ],
+      "anchors_500_ridge": 0.6802010827532868,
+      "anchors_500_ridge_draws": [
+       0.6636,
+       0.6763,
+       0.7007
+      ],
+      "anchors_500_procrustes": 0.6554524361948956,
+      "anchors_500_procrustes_draws": [
+       0.652,
+       0.645,
+       0.6694
+      ],
+      "anchors_all_ridge": 0.7436194895591647,
+      "anchors_all_ridge_draws": [
+       0.7436
+      ],
+      "anchors_all_procrustes": 0.6983758700696056,
+      "anchors_all_procrustes_draws": [
+       0.6984
+      ],
+      "layer_src": 6,
+      "layer_tgt": 6
+     },
+     "8->8": {
+      "ceiling_src": 0.7378190255220418,
+      "ceiling_tgt": 0.7761020881670534,
+      "cross_raw": 0.5220417633410673,
+      "anchors_0_distmatch": 0.5092807424593968,
+      "anchors_10_ridge": 0.58584686774942,
+      "anchors_10_ridge_draws": [
+       0.6334,
+       0.5023,
+       0.6218
+      ],
+      "anchors_10_procrustes": 0.54292343387471,
+      "anchors_10_procrustes_draws": [
+       0.5754,
+       0.5,
+       0.5534
+      ],
+      "anchors_50_ridge": 0.6481051817478731,
+      "anchors_50_ridge_draws": [
+       0.6752,
+       0.6183,
+       0.6508
+      ],
+      "anchors_50_procrustes": 0.5336426914153133,
+      "anchors_50_procrustes_draws": [
+       0.5128,
+       0.5522,
+       0.536
+      ],
+      "anchors_100_ridge": 0.705723124516628,
+      "anchors_100_ridge_draws": [
+       0.7088,
+       0.6972,
+       0.7111
+      ],
+      "anchors_100_procrustes": 0.6098221191028615,
+      "anchors_100_procrustes_draws": [
+       0.6079,
+       0.6218,
+       0.5998
+      ],
+      "anchors_500_ridge": 0.693735498839907,
+      "anchors_500_ridge_draws": [
+       0.7019,
+       0.6856,
+       0.6937
+      ],
+      "anchors_500_procrustes": 0.6948955916473318,
+      "anchors_500_procrustes_draws": [
+       0.7019,
+       0.6879,
+       0.6949
+      ],
+      "anchors_all_ridge": 0.7470997679814385,
+      "anchors_all_ridge_draws": [
+       0.7471
+      ],
+      "anchors_all_procrustes": 0.7412993039443155,
+      "anchors_all_procrustes_draws": [
+       0.7413
+      ],
+      "layer_src": 8,
+      "layer_tgt": 8
+     },
+     "10->10": {
+      "ceiling_src": 0.7099767981438515,
+      "ceiling_tgt": 0.7726218097447796,
+      "cross_raw": 0.5324825986078886,
+      "anchors_0_distmatch": 0.5777262180974478,
+      "anchors_10_ridge": 0.5510440835266821,
+      "anchors_10_ridge_draws": [
+       0.5824,
+       0.507,
+       0.5638
+      ],
+      "anchors_10_procrustes": 0.5042536736272235,
+      "anchors_10_procrustes_draws": [
+       0.5267,
+       0.478,
+       0.5081
+      ],
+      "anchors_50_ridge": 0.6736272235112143,
+      "anchors_50_ridge_draws": [
+       0.6682,
+       0.652,
+       0.7007
+      ],
+      "anchors_50_procrustes": 0.5815931941221965,
+      "anchors_50_procrustes_draws": [
+       0.5998,
+       0.5951,
+       0.5499
+      ],
+      "anchors_100_ridge": 0.6960556844547563,
+      "anchors_100_ridge_draws": [
+       0.6937,
+       0.6914,
+       0.703
+      ],
+      "anchors_100_procrustes": 0.5997679814385152,
+      "anchors_100_procrustes_draws": [
+       0.5893,
+       0.6137,
+       0.5963
+      ],
+      "anchors_500_ridge": 0.7068832173240526,
+      "anchors_500_ridge_draws": [
+       0.6961,
+       0.6984,
+       0.7262
+      ],
+      "anchors_500_procrustes": 0.703016241299304,
+      "anchors_500_procrustes_draws": [
+       0.7042,
+       0.6995,
+       0.7053
+      ],
+      "anchors_all_ridge": 0.7703016241299304,
+      "anchors_all_ridge_draws": [
+       0.7703
+      ],
+      "anchors_all_procrustes": 0.7494199535962877,
+      "anchors_all_procrustes_draws": [
+       0.7494
+      ],
+      "layer_src": 10,
+      "layer_tgt": 10
+     },
+     "12->12": {
+      "ceiling_src": 0.7157772621809745,
+      "ceiling_tgt": 0.7691415313225058,
+      "cross_raw": 0.537122969837587,
+      "anchors_0_distmatch": 0.47447795823665895,
+      "anchors_10_ridge": 0.5197215777262181,
+      "anchors_10_ridge_draws": [
+       0.5023,
+       0.5012,
+       0.5557
+      ],
+      "anchors_10_procrustes": 0.5537509667440063,
+      "anchors_10_procrustes_draws": [
+       0.522,
+       0.5661,
+       0.5731
+      ],
+      "anchors_50_ridge": 0.6279969064191803,
+      "anchors_50_ridge_draws": [
+       0.6404,
+       0.6125,
+       0.6311
+      ],
+      "anchors_50_procrustes": 0.5607115235885537,
+      "anchors_50_procrustes_draws": [
+       0.558,
+       0.5452,
+       0.5789
+      ],
+      "anchors_100_ridge": 0.6597061098221191,
+      "anchors_100_ridge_draws": [
+       0.6845,
+       0.6404,
+       0.6543
+      ],
+      "anchors_100_procrustes": 0.5726991492652745,
+      "anchors_100_procrustes_draws": [
+       0.5777,
+       0.5534,
+       0.587
+      ],
+      "anchors_500_ridge": 0.7455529775715392,
+      "anchors_500_ridge_draws": [
+       0.7378,
+       0.7413,
+       0.7575
+      ],
+      "anchors_500_procrustes": 0.6376643464810517,
+      "anchors_500_procrustes_draws": [
+       0.6369,
+       0.6195,
+       0.6566
+      ],
+      "anchors_all_ridge": 0.777262180974478,
+      "anchors_all_ridge_draws": [
+       0.7773
+      ],
+      "anchors_all_procrustes": 0.6415313225058005,
+      "anchors_all_procrustes_draws": [
+       0.6415
+      ],
+      "layer_src": 12,
+      "layer_tgt": 12
+     }
+    }
+   }
+  },
+  "gpt2->pythia-160m": {
+   "animal_identity": {
+    "n": 1462,
+    "n_train": 1166,
+    "n_test": 296,
+    "layers": {
+     "2->2": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 0.0,
+      "anchors_0_distmatch": 0.9831081081081081,
+      "anchors_10_ridge": 0.8851351351351351,
+      "anchors_10_ridge_draws": [
+       1.0,
+       0.8345,
+       0.8209
+      ],
+      "anchors_10_procrustes": 0.7252252252252251,
+      "anchors_10_procrustes_draws": [
+       1.0,
+       0.5203,
+       0.6554
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 0.9932432432432433,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       0.9797,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 2,
+      "layer_tgt": 2
+     },
+     "4->4": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 0.17567567567567569,
+      "anchors_0_distmatch": 0.4391891891891892,
+      "anchors_10_ridge": 0.8862612612612613,
+      "anchors_10_ridge_draws": [
+       1.0,
+       0.8345,
+       0.8243
+      ],
+      "anchors_10_procrustes": 0.6227477477477478,
+      "anchors_10_procrustes_draws": [
+       0.8345,
+       0.4223,
+       0.6115
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 0.9695945945945946,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       0.9088,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 4,
+      "layer_tgt": 4
+     },
+     "6->6": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 0.17567567567567569,
+      "anchors_0_distmatch": 0.20270270270270271,
+      "anchors_10_ridge": 0.8862612612612613,
+      "anchors_10_ridge_draws": [
+       1.0,
+       0.8345,
+       0.8243
+      ],
+      "anchors_10_procrustes": 0.5371621621621622,
+      "anchors_10_procrustes_draws": [
+       0.8345,
+       0.2466,
+       0.5304
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 0.9358108108108109,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       0.8074,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 6,
+      "layer_tgt": 6
+     },
+     "8->8": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 0.17567567567567569,
+      "anchors_0_distmatch": 0.34121621621621623,
+      "anchors_10_ridge": 0.8862612612612613,
+      "anchors_10_ridge_draws": [
+       1.0,
+       0.8345,
+       0.8243
+      ],
+      "anchors_10_procrustes": 0.49662162162162166,
+      "anchors_10_procrustes_draws": [
+       0.8345,
+       0.1655,
+       0.4899
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 0.9256756756756755,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       0.7804,
+       0.9966
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 8,
+      "layer_tgt": 8
+     },
+     "10->10": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 0.17567567567567569,
+      "anchors_0_distmatch": 0.5202702702702703,
+      "anchors_10_ridge": 0.8277027027027026,
+      "anchors_10_ridge_draws": [
+       1.0,
+       0.8074,
+       0.6757
+      ],
+      "anchors_10_procrustes": 0.44819819819819817,
+      "anchors_10_procrustes_draws": [
+       0.6892,
+       0.1655,
+       0.4899
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 0.8502252252252253,
+      "anchors_50_procrustes_draws": [
+       0.9932,
+       0.5777,
+       0.9797
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 0.9954954954954954,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       0.9865,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 10,
+      "layer_tgt": 10
+     },
+     "12->12": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 0.15878378378378377,
+      "anchors_0_distmatch": 0.07094594594594594,
+      "anchors_10_ridge": 0.7905405405405405,
+      "anchors_10_ridge_draws": [
+       1.0,
+       0.7162,
+       0.6554
+      ],
+      "anchors_10_procrustes": 0.6768018018018017,
+      "anchors_10_procrustes_draws": [
+       0.8074,
+       0.6115,
+       0.6115
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 0.9380630630630632,
+      "anchors_50_procrustes_draws": [
+       0.9358,
+       0.9764,
+       0.902
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 0.9628378378378378,
+      "anchors_100_procrustes_draws": [
+       0.9628,
+       0.9561,
+       0.9696
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 0.9740990990990991,
+      "anchors_500_procrustes_draws": [
+       0.9764,
+       0.973,
+       0.973
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 0.972972972972973,
+      "anchors_all_procrustes_draws": [
+       0.973
+      ],
+      "layer_src": 12,
+      "layer_tgt": 12
+     }
+    }
+   },
+   "colour": {
+    "n": 4200,
+    "n_train": 3249,
+    "n_test": 951,
+    "layers": {
+     "2->2": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 0.1650893796004206,
+      "anchors_0_distmatch": 1.0,
+      "anchors_10_ridge": 0.7837364178058185,
+      "anchors_10_ridge_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_10_procrustes": 0.7837364178058185,
+      "anchors_10_procrustes_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 2,
+      "layer_tgt": 2
+     },
+     "4->4": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 0.1650893796004206,
+      "anchors_0_distmatch": 0.32597266035751843,
+      "anchors_10_ridge": 0.7837364178058185,
+      "anchors_10_ridge_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_10_procrustes": 0.7837364178058185,
+      "anchors_10_procrustes_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 4,
+      "layer_tgt": 4
+     },
+     "6->6": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 0.1650893796004206,
+      "anchors_0_distmatch": 0.48475289169295477,
+      "anchors_10_ridge": 0.7837364178058185,
+      "anchors_10_ridge_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_10_procrustes": 0.7241500175254117,
+      "anchors_10_procrustes_draws": [
+       0.8391,
+       0.6604,
+       0.673
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 6,
+      "layer_tgt": 6
+     },
+     "8->8": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 0.1650893796004206,
+      "anchors_0_distmatch": 0.1587802313354364,
+      "anchors_10_ridge": 0.7837364178058185,
+      "anchors_10_ridge_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_10_procrustes": 0.671223273746933,
+      "anchors_10_procrustes_draws": [
+       0.8391,
+       0.5016,
+       0.673
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 0.9463722397476341,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       0.8391,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 8,
+      "layer_tgt": 8
+     },
+     "10->10": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 0.16824395373291273,
+      "anchors_0_distmatch": 0.0,
+      "anchors_10_ridge": 0.7837364178058185,
+      "anchors_10_ridge_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_10_procrustes": 0.5590606379249913,
+      "anchors_10_procrustes_draws": [
+       0.8391,
+       0.3333,
+       0.5047
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 0.9463722397476341,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       0.8391,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 10,
+      "layer_tgt": 10
+     },
+     "12->12": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 0.1587802313354364,
+      "anchors_0_distmatch": 0.0,
+      "anchors_10_ridge": 0.7837364178058185,
+      "anchors_10_ridge_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_10_procrustes": 0.8366631615842972,
+      "anchors_10_procrustes_draws": [
+       0.8391,
+       0.8391,
+       0.8318
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 12,
+      "layer_tgt": 12
+     }
+    }
+   },
+   "number": {
+    "n": 4200,
+    "n_train": 3249,
+    "n_test": 951,
+    "layers": {
+     "2->2": {
+      "ceiling_src": 0.9894847528916929,
+      "ceiling_tgt": 0.9894847528916929,
+      "cross_raw": 0.5972660357518401,
+      "anchors_0_distmatch": 0.6056782334384858,
+      "anchors_10_ridge": 0.8114265685243603,
+      "anchors_10_ridge_draws": [
+       0.7161,
+       0.8812,
+       0.837
+      ],
+      "anchors_10_procrustes": 0.7409744128987031,
+      "anchors_10_procrustes_draws": [
+       0.6414,
+       0.6803,
+       0.9012
+      ],
+      "anchors_50_ridge": 0.9870311952330879,
+      "anchors_50_ridge_draws": [
+       0.9821,
+       0.9895,
+       0.9895
+      ],
+      "anchors_50_procrustes": 0.9894847528916929,
+      "anchors_50_procrustes_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_100_ridge": 0.9894847528916929,
+      "anchors_100_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_100_procrustes": 0.9835261128636522,
+      "anchors_100_procrustes_draws": [
+       0.9716,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_ridge": 0.9894847528916929,
+      "anchors_500_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_procrustes": 0.9775674728356116,
+      "anchors_500_procrustes_draws": [
+       0.96,
+       0.9895,
+       0.9832
+      ],
+      "anchors_all_ridge": 0.9894847528916929,
+      "anchors_all_ridge_draws": [
+       0.9895
+      ],
+      "anchors_all_procrustes": 0.964248159831756,
+      "anchors_all_procrustes_draws": [
+       0.9642
+      ],
+      "layer_src": 2,
+      "layer_tgt": 2
+     },
+     "4->4": {
+      "ceiling_src": 0.9894847528916929,
+      "ceiling_tgt": 0.9894847528916929,
+      "cross_raw": 0.5972660357518401,
+      "anchors_0_distmatch": 0.434279705573081,
+      "anchors_10_ridge": 0.8496319663512093,
+      "anchors_10_ridge_draws": [
+       0.7655,
+       0.918,
+       0.8654
+      ],
+      "anchors_10_procrustes": 0.7136347704171048,
+      "anchors_10_procrustes_draws": [
+       0.6225,
+       0.612,
+       0.9064
+      ],
+      "anchors_50_ridge": 0.9852786540483701,
+      "anchors_50_ridge_draws": [
+       0.9832,
+       0.9832,
+       0.9895
+      ],
+      "anchors_50_procrustes": 0.979670522257273,
+      "anchors_50_procrustes_draws": [
+       0.9895,
+       0.96,
+       0.9895
+      ],
+      "anchors_100_ridge": 0.9894847528916929,
+      "anchors_100_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_100_procrustes": 0.9828250963897651,
+      "anchors_100_procrustes_draws": [
+       0.9758,
+       0.9832,
+       0.9895
+      ],
+      "anchors_500_ridge": 0.9894847528916929,
+      "anchors_500_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_procrustes": 0.9733613739922888,
+      "anchors_500_procrustes_draws": [
+       0.9611,
+       0.9832,
+       0.9758
+      ],
+      "anchors_all_ridge": 0.9894847528916929,
+      "anchors_all_ridge_draws": [
+       0.9895
+      ],
+      "anchors_all_procrustes": 0.9716088328075709,
+      "anchors_all_procrustes_draws": [
+       0.9716
+      ],
+      "layer_src": 4,
+      "layer_tgt": 4
+     },
+     "6->6": {
+      "ceiling_src": 0.9894847528916929,
+      "ceiling_tgt": 0.9894847528916929,
+      "cross_raw": 0.5972660357518401,
+      "anchors_0_distmatch": 0.4426919032597266,
+      "anchors_10_ridge": 0.9551349456712233,
+      "anchors_10_ridge_draws": [
+       0.9495,
+       0.9758,
+       0.9401
+      ],
+      "anchors_10_procrustes": 0.7237995092884684,
+      "anchors_10_procrustes_draws": [
+       0.5994,
+       0.5973,
+       0.9748
+      ],
+      "anchors_50_ridge": 0.9849281458114265,
+      "anchors_50_ridge_draws": [
+       0.9758,
+       0.9895,
+       0.9895
+      ],
+      "anchors_50_procrustes": 0.9894847528916929,
+      "anchors_50_procrustes_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_100_ridge": 0.9870311952330879,
+      "anchors_100_ridge_draws": [
+       0.9821,
+       0.9895,
+       0.9895
+      ],
+      "anchors_100_procrustes": 0.9849281458114265,
+      "anchors_100_procrustes_draws": [
+       0.9758,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_ridge": 0.9894847528916929,
+      "anchors_500_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_procrustes": 0.9793200140203294,
+      "anchors_500_procrustes_draws": [
+       0.9653,
+       0.9895,
+       0.9832
+      ],
+      "anchors_all_ridge": 0.9894847528916929,
+      "anchors_all_ridge_draws": [
+       0.9895
+      ],
+      "anchors_all_procrustes": 0.9758149316508938,
+      "anchors_all_procrustes_draws": [
+       0.9758
+      ],
+      "layer_src": 6,
+      "layer_tgt": 6
+     },
+     "8->8": {
+      "ceiling_src": 0.9894847528916929,
+      "ceiling_tgt": 0.9894847528916929,
+      "cross_raw": 0.5972660357518401,
+      "anchors_0_distmatch": 0.7202944269190326,
+      "anchors_10_ridge": 0.9565369786189976,
+      "anchors_10_ridge_draws": [
+       0.9537,
+       0.9758,
+       0.9401
+      ],
+      "anchors_10_procrustes": 0.704521556256572,
+      "anchors_10_procrustes_draws": [
+       0.5973,
+       0.5973,
+       0.919
+      ],
+      "anchors_50_ridge": 0.9800210304942166,
+      "anchors_50_ridge_draws": [
+       0.9685,
+       0.9895,
+       0.9821
+      ],
+      "anchors_50_procrustes": 0.956186470382054,
+      "anchors_50_procrustes_draws": [
+       0.9895,
+       0.9085,
+       0.9706
+      ],
+      "anchors_100_ridge": 0.9845776375744829,
+      "anchors_100_ridge_draws": [
+       0.9821,
+       0.9895,
+       0.9821
+      ],
+      "anchors_100_procrustes": 0.9824745881528215,
+      "anchors_100_procrustes_draws": [
+       0.9685,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_ridge": 0.9894847528916929,
+      "anchors_500_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_procrustes": 0.9740623904661759,
+      "anchors_500_procrustes_draws": [
+       0.9569,
+       0.9895,
+       0.9758
+      ],
+      "anchors_all_ridge": 0.9894847528916929,
+      "anchors_all_ridge_draws": [
+       0.9895
+      ],
+      "anchors_all_procrustes": 0.9684542586750788,
+      "anchors_all_procrustes_draws": [
+       0.9685
+      ],
+      "layer_src": 8,
+      "layer_tgt": 8
+     },
+     "10->10": {
+      "ceiling_src": 0.9894847528916929,
+      "ceiling_tgt": 0.9894847528916929,
+      "cross_raw": 0.4027339642481598,
+      "anchors_0_distmatch": 0.5173501577287066,
+      "anchors_10_ridge": 0.9828250963897651,
+      "anchors_10_ridge_draws": [
+       0.9832,
+       0.9758,
+       0.9895
+      ],
+      "anchors_10_procrustes": 0.7097791798107256,
+      "anchors_10_procrustes_draws": [
+       0.5973,
+       0.5973,
+       0.9348
+      ],
+      "anchors_50_ridge": 0.9800210304942166,
+      "anchors_50_ridge_draws": [
+       0.9685,
+       0.9895,
+       0.9821
+      ],
+      "anchors_50_procrustes": 0.9442691903259727,
+      "anchors_50_procrustes_draws": [
+       0.9779,
+       0.877,
+       0.9779
+      ],
+      "anchors_100_ridge": 0.9845776375744829,
+      "anchors_100_ridge_draws": [
+       0.9821,
+       0.9895,
+       0.9821
+      ],
+      "anchors_100_procrustes": 0.9873817034700315,
+      "anchors_100_procrustes_draws": [
+       0.9832,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_ridge": 0.9894847528916929,
+      "anchors_500_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_procrustes": 0.9775674728356116,
+      "anchors_500_procrustes_draws": [
+       0.96,
+       0.9895,
+       0.9832
+      ],
+      "anchors_all_ridge": 0.9894847528916929,
+      "anchors_all_ridge_draws": [
+       0.9895
+      ],
+      "anchors_all_procrustes": 0.964248159831756,
+      "anchors_all_procrustes_draws": [
+       0.9642
+      ],
+      "layer_src": 10,
+      "layer_tgt": 10
+     },
+     "12->12": {
+      "ceiling_src": 0.9894847528916929,
+      "ceiling_tgt": 0.9894847528916929,
+      "cross_raw": 0.4027339642481598,
+      "anchors_0_distmatch": 0.7518401682439537,
+      "anchors_10_ridge": 0.9800210304942166,
+      "anchors_10_ridge_draws": [
+       0.9685,
+       0.9821,
+       0.9895
+      ],
+      "anchors_10_procrustes": 0.8629512793550648,
+      "anchors_10_procrustes_draws": [
+       0.9359,
+       0.8065,
+       0.8465
+      ],
+      "anchors_50_ridge": 0.9845776375744829,
+      "anchors_50_ridge_draws": [
+       0.9821,
+       0.9895,
+       0.9821
+      ],
+      "anchors_50_procrustes": 0.8633017875920084,
+      "anchors_50_procrustes_draws": [
+       0.8644,
+       0.8991,
+       0.8265
+      ],
+      "anchors_100_ridge": 0.9845776375744829,
+      "anchors_100_ridge_draws": [
+       0.9821,
+       0.9895,
+       0.9821
+      ],
+      "anchors_100_procrustes": 0.8640028040658955,
+      "anchors_100_procrustes_draws": [
+       0.878,
+       0.836,
+       0.878
+      ],
+      "anchors_500_ridge": 0.9894847528916929,
+      "anchors_500_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_procrustes": 0.8675078864353312,
+      "anchors_500_procrustes_draws": [
+       0.8559,
+       0.8917,
+       0.8549
+      ],
+      "anchors_all_ridge": 0.9894847528916929,
+      "anchors_all_ridge_draws": [
+       0.9895
+      ],
+      "anchors_all_procrustes": 0.8832807570977917,
+      "anchors_all_procrustes_draws": [
+       0.8833
+      ],
+      "layer_src": 12,
+      "layer_tgt": 12
+     }
+    }
+   },
+   "sentiment": {
+    "n": 2872,
+    "n_train": 2010,
+    "n_test": 862,
+    "layers": {
+     "2->2": {
+      "ceiling_src": 0.6890951276102089,
+      "ceiling_tgt": 0.6496519721577726,
+      "cross_raw": 0.5324825986078886,
+      "anchors_0_distmatch": 0.5127610208816705,
+      "anchors_10_ridge": 0.5185614849187935,
+      "anchors_10_ridge_draws": [
+       0.5336,
+       0.4826,
+       0.5394
+      ],
+      "anchors_10_procrustes": 0.5232018561484919,
+      "anchors_10_procrustes_draws": [
+       0.5023,
+       0.5197,
+       0.5476
+      ],
+      "anchors_50_ridge": 0.5924207269914926,
+      "anchors_50_ridge_draws": [
+       0.6044,
+       0.594,
+       0.5789
+      ],
+      "anchors_50_procrustes": 0.5332559938128384,
+      "anchors_50_procrustes_draws": [
+       0.5394,
+       0.5371,
+       0.5232
+      ],
+      "anchors_100_ridge": 0.6129156999226605,
+      "anchors_100_ridge_draws": [
+       0.5963,
+       0.623,
+       0.6195
+      ],
+      "anchors_100_procrustes": 0.5603248259860789,
+      "anchors_100_procrustes_draws": [
+       0.5626,
+       0.5719,
+       0.5464
+      ],
+      "anchors_500_ridge": 0.6214230471771075,
+      "anchors_500_ridge_draws": [
+       0.6206,
+       0.623,
+       0.6206
+      ],
+      "anchors_500_procrustes": 0.5738592420726992,
+      "anchors_500_procrustes_draws": [
+       0.5754,
+       0.5835,
+       0.5626
+      ],
+      "anchors_all_ridge": 0.6438515081206496,
+      "anchors_all_ridge_draws": [
+       0.6439
+      ],
+      "anchors_all_procrustes": 0.617169373549884,
+      "anchors_all_procrustes_draws": [
+       0.6172
+      ],
+      "layer_src": 2,
+      "layer_tgt": 2
+     },
+     "4->4": {
+      "ceiling_src": 0.7250580046403712,
+      "ceiling_tgt": 0.6844547563805105,
+      "cross_raw": 0.5266821345707656,
+      "anchors_0_distmatch": 0.4756380510440835,
+      "anchors_10_ridge": 0.5146945088940448,
+      "anchors_10_ridge_draws": [
+       0.4954,
+       0.4849,
+       0.5638
+      ],
+      "anchors_10_procrustes": 0.4756380510440836,
+      "anchors_10_procrustes_draws": [
+       0.4942,
+       0.4408,
+       0.4919
+      ],
+      "anchors_50_ridge": 0.6036349574632638,
+      "anchors_50_ridge_draws": [
+       0.6009,
+       0.5974,
+       0.6125
+      ],
+      "anchors_50_procrustes": 0.54292343387471,
+      "anchors_50_procrustes_draws": [
+       0.5244,
+       0.551,
+       0.5534
+      ],
+      "anchors_100_ridge": 0.6372776488785769,
+      "anchors_100_ridge_draws": [
+       0.6195,
+       0.6288,
+       0.6636
+      ],
+      "anchors_100_procrustes": 0.5804331013147719,
+      "anchors_100_procrustes_draws": [
+       0.5812,
+       0.587,
+       0.5731
+      ],
+      "anchors_500_ridge": 0.694122196442382,
+      "anchors_500_ridge_draws": [
+       0.6798,
+       0.71,
+       0.6926
+      ],
+      "anchors_500_procrustes": 0.6272235112142305,
+      "anchors_500_procrustes_draws": [
+       0.6125,
+       0.6415,
+       0.6276
+      ],
+      "anchors_all_ridge": 0.6844547563805105,
+      "anchors_all_ridge_draws": [
+       0.6845
+      ],
+      "anchors_all_procrustes": 0.6624129930394431,
+      "anchors_all_procrustes_draws": [
+       0.6624
+      ],
+      "layer_src": 4,
+      "layer_tgt": 4
+     },
+     "6->6": {
+      "ceiling_src": 0.7563805104408353,
+      "ceiling_tgt": 0.7308584686774942,
+      "cross_raw": 0.4582366589327146,
+      "anchors_0_distmatch": 0.5069605568445475,
+      "anchors_10_ridge": 0.5475638051044083,
+      "anchors_10_ridge_draws": [
+       0.5278,
+       0.5626,
+       0.5522
+      ],
+      "anchors_10_procrustes": 0.5498839907192576,
+      "anchors_10_procrustes_draws": [
+       0.522,
+       0.5858,
+       0.5418
+      ],
+      "anchors_50_ridge": 0.6260634184068059,
+      "anchors_50_ridge_draws": [
+       0.6288,
+       0.6241,
+       0.6253
+      ],
+      "anchors_50_procrustes": 0.5692188708430007,
+      "anchors_50_procrustes_draws": [
+       0.5742,
+       0.5789,
+       0.5545
+      ],
+      "anchors_100_ridge": 0.6767208043310132,
+      "anchors_100_ridge_draws": [
+       0.6729,
+       0.6531,
+       0.7042
+      ],
+      "anchors_100_procrustes": 0.6206496519721577,
+      "anchors_100_procrustes_draws": [
+       0.5998,
+       0.6195,
+       0.6427
+      ],
+      "anchors_500_ridge": 0.7219644238205724,
+      "anchors_500_ridge_draws": [
+       0.7146,
+       0.7181,
+       0.7332
+      ],
+      "anchors_500_procrustes": 0.6450116009280742,
+      "anchors_500_procrustes_draws": [
+       0.6415,
+       0.6497,
+       0.6439
+      ],
+      "anchors_all_ridge": 0.7320185614849188,
+      "anchors_all_ridge_draws": [
+       0.732
+      ],
+      "anchors_all_procrustes": 0.6716937354988399,
+      "anchors_all_procrustes_draws": [
+       0.6717
+      ],
+      "layer_src": 6,
+      "layer_tgt": 6
+     },
+     "8->8": {
+      "ceiling_src": 0.7761020881670534,
+      "ceiling_tgt": 0.7378190255220418,
+      "cross_raw": 0.4756380510440835,
+      "anchors_0_distmatch": 0.5034802784222738,
+      "anchors_10_ridge": 0.5672853828306265,
+      "anchors_10_ridge_draws": [
+       0.5302,
+       0.5626,
+       0.609
+      ],
+      "anchors_10_procrustes": 0.5301624129930395,
+      "anchors_10_procrustes_draws": [
+       0.5673,
+       0.493,
+       0.5302
+      ],
+      "anchors_50_ridge": 0.6295436968290796,
+      "anchors_50_ridge_draws": [
+       0.6299,
+       0.6137,
+       0.645
+      ],
+      "anchors_50_procrustes": 0.5607115235885537,
+      "anchors_50_procrustes_draws": [
+       0.5545,
+       0.5557,
+       0.5719
+      ],
+      "anchors_100_ridge": 0.6740139211136892,
+      "anchors_100_ridge_draws": [
+       0.6508,
+       0.6601,
+       0.7111
+      ],
+      "anchors_100_procrustes": 0.5870069605568445,
+      "anchors_100_procrustes_draws": [
+       0.558,
+       0.5742,
+       0.6288
+      ],
+      "anchors_500_ridge": 0.7281515854601701,
+      "anchors_500_ridge_draws": [
+       0.7309,
+       0.7158,
+       0.7378
+      ],
+      "anchors_500_procrustes": 0.617169373549884,
+      "anchors_500_procrustes_draws": [
+       0.616,
+       0.5858,
+       0.6497
+      ],
+      "anchors_all_ridge": 0.7494199535962877,
+      "anchors_all_ridge_draws": [
+       0.7494
+      ],
+      "anchors_all_procrustes": 0.6809744779582366,
+      "anchors_all_procrustes_draws": [
+       0.681
+      ],
+      "layer_src": 8,
+      "layer_tgt": 8
+     },
+     "10->10": {
+      "ceiling_src": 0.7726218097447796,
+      "ceiling_tgt": 0.7099767981438515,
+      "cross_raw": 0.4918793503480278,
+      "anchors_0_distmatch": 0.5568445475638051,
+      "anchors_10_ridge": 0.5560711523588554,
+      "anchors_10_ridge_draws": [
+       0.558,
+       0.522,
+       0.5882
+      ],
+      "anchors_10_procrustes": 0.5282289249806651,
+      "anchors_10_procrustes_draws": [
+       0.5186,
+       0.529,
+       0.5371
+      ],
+      "anchors_50_ridge": 0.6287703016241298,
+      "anchors_50_ridge_draws": [
+       0.6253,
+       0.6265,
+       0.6346
+      ],
+      "anchors_50_procrustes": 0.5746326372776488,
+      "anchors_50_procrustes_draws": [
+       0.5789,
+       0.5696,
+       0.5754
+      ],
+      "anchors_100_ridge": 0.6655065738592422,
+      "anchors_100_ridge_draws": [
+       0.6485,
+       0.6589,
+       0.6891
+      ],
+      "anchors_100_procrustes": 0.5784996133023975,
+      "anchors_100_procrustes_draws": [
+       0.5534,
+       0.5951,
+       0.587
+      ],
+      "anchors_500_ridge": 0.7115235885537509,
+      "anchors_500_ridge_draws": [
+       0.6961,
+       0.7042,
+       0.7343
+      ],
+      "anchors_500_procrustes": 0.5761794276875484,
+      "anchors_500_procrustes_draws": [
+       0.565,
+       0.5754,
+       0.5882
+      ],
+      "anchors_all_ridge": 0.7470997679814385,
+      "anchors_all_ridge_draws": [
+       0.7471
+      ],
+      "anchors_all_procrustes": 0.6102088167053364,
+      "anchors_all_procrustes_draws": [
+       0.6102
+      ],
+      "layer_src": 10,
+      "layer_tgt": 10
+     },
+     "12->12": {
+      "ceiling_src": 0.7691415313225058,
+      "ceiling_tgt": 0.7157772621809745,
+      "cross_raw": 0.4617169373549884,
+      "anchors_0_distmatch": 0.45591647331786544,
+      "anchors_10_ridge": 0.5931941221964424,
+      "anchors_10_ridge_draws": [
+       0.5592,
+       0.6265,
+       0.594
+      ],
+      "anchors_10_procrustes": 0.4895591647331787,
+      "anchors_10_procrustes_draws": [
+       0.442,
+       0.5186,
+       0.5081
+      ],
+      "anchors_50_ridge": 0.6488785769528228,
+      "anchors_50_ridge_draws": [
+       0.6392,
+       0.6752,
+       0.6323
+      ],
+      "anchors_50_procrustes": 0.5023201856148493,
+      "anchors_50_procrustes_draws": [
+       0.5197,
+       0.5186,
+       0.4687
+      ],
+      "anchors_100_ridge": 0.6809744779582366,
+      "anchors_100_ridge_draws": [
+       0.6636,
+       0.7065,
+       0.6729
+      ],
+      "anchors_100_procrustes": 0.5139211136890952,
+      "anchors_100_procrustes_draws": [
+       0.5023,
+       0.5464,
+       0.493
+      ],
+      "anchors_500_ridge": 0.6983758700696057,
+      "anchors_500_ridge_draws": [
+       0.6833,
+       0.6787,
+       0.7332
+      ],
+      "anchors_500_procrustes": 0.5804331013147718,
+      "anchors_500_procrustes_draws": [
+       0.5951,
+       0.5522,
+       0.594
+      ],
+      "anchors_all_ridge": 0.7412993039443155,
+      "anchors_all_ridge_draws": [
+       0.7413
+      ],
+      "anchors_all_procrustes": 0.5916473317865429,
+      "anchors_all_procrustes_draws": [
+       0.5916
+      ],
+      "layer_src": 12,
+      "layer_tgt": 12
+     }
+    }
+   }
+  }
+ },
+ "i": {
+  "pythia-160m->pythia-160m-deduped": {
+   "animal_identity": {
+    "n": 1462,
+    "n_train": 1166,
+    "n_test": 296,
+    "layers": {
+     "2->2": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 1.0,
+      "anchors_0_distmatch": 0.5168918918918919,
+      "anchors_10_ridge": 0.8862612612612613,
+      "anchors_10_ridge_draws": [
+       1.0,
+       0.8345,
+       0.8243
+      ],
+      "anchors_10_procrustes": 0.8862612612612613,
+      "anchors_10_procrustes_draws": [
+       1.0,
+       0.8345,
+       0.8243
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 2,
+      "layer_tgt": 2
+     },
+     "4->4": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 1.0,
+      "anchors_0_distmatch": 0.6655405405405406,
+      "anchors_10_ridge": 0.8851351351351351,
+      "anchors_10_ridge_draws": [
+       1.0,
+       0.8345,
+       0.8209
+      ],
+      "anchors_10_procrustes": 0.8862612612612613,
+      "anchors_10_procrustes_draws": [
+       1.0,
+       0.8345,
+       0.8243
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 4,
+      "layer_tgt": 4
+     },
+     "6->6": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 0.6621621621621622,
+      "anchors_0_distmatch": 0.4797297297297297,
+      "anchors_10_ridge": 0.8795045045045046,
+      "anchors_10_ridge_draws": [
+       1.0,
+       0.8345,
+       0.8041
+      ],
+      "anchors_10_procrustes": 0.8851351351351351,
+      "anchors_10_procrustes_draws": [
+       1.0,
+       0.8345,
+       0.8209
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 6,
+      "layer_tgt": 6
+     },
+     "8->8": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 1.0,
+      "anchors_0_distmatch": 0.22635135135135134,
+      "anchors_10_ridge": 0.8862612612612613,
+      "anchors_10_ridge_draws": [
+       1.0,
+       0.8345,
+       0.8243
+      ],
+      "anchors_10_procrustes": 0.8862612612612613,
+      "anchors_10_procrustes_draws": [
+       1.0,
+       0.8345,
+       0.8243
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 8,
+      "layer_tgt": 8
+     },
+     "10->10": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 0.44932432432432434,
+      "anchors_0_distmatch": 0.7331081081081081,
+      "anchors_10_ridge": 0.7961711711711712,
+      "anchors_10_ridge_draws": [
+       1.0,
+       0.7331,
+       0.6554
+      ],
+      "anchors_10_procrustes": 0.8063063063063063,
+      "anchors_10_procrustes_draws": [
+       1.0,
+       0.7635,
+       0.6554
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 10,
+      "layer_tgt": 10
+     },
+     "12->12": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 0.6013513513513513,
+      "anchors_0_distmatch": 0.32432432432432434,
+      "anchors_10_ridge": 0.811936936936937,
+      "anchors_10_ridge_draws": [
+       1.0,
+       0.7297,
+       0.7061
+      ],
+      "anchors_10_procrustes": 0.8130630630630632,
+      "anchors_10_procrustes_draws": [
+       0.9899,
+       0.7635,
+       0.6858
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 12,
+      "layer_tgt": 12
+     }
+    }
+   },
+   "colour": {
+    "n": 4200,
+    "n_train": 3249,
+    "n_test": 951,
+    "layers": {
+     "2->2": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 1.0,
+      "anchors_0_distmatch": 0.48475289169295477,
+      "anchors_10_ridge": 0.7837364178058185,
+      "anchors_10_ridge_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_10_procrustes": 0.7837364178058185,
+      "anchors_10_procrustes_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 2,
+      "layer_tgt": 2
+     },
+     "4->4": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 1.0,
+      "anchors_0_distmatch": 0.32597266035751843,
+      "anchors_10_ridge": 0.7837364178058185,
+      "anchors_10_ridge_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_10_procrustes": 0.7837364178058185,
+      "anchors_10_procrustes_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 4,
+      "layer_tgt": 4
+     },
+     "6->6": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 0.49737118822292326,
+      "anchors_0_distmatch": 0.6635120925341745,
+      "anchors_10_ridge": 0.7837364178058185,
+      "anchors_10_ridge_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_10_procrustes": 0.7837364178058185,
+      "anchors_10_procrustes_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 6,
+      "layer_tgt": 6
+     },
+     "8->8": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 0.8212407991587802,
+      "anchors_0_distmatch": 0.6529968454258676,
+      "anchors_10_ridge": 0.7837364178058185,
+      "anchors_10_ridge_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_10_procrustes": 0.7837364178058185,
+      "anchors_10_procrustes_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 8,
+      "layer_tgt": 8
+     },
+     "10->10": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 1.0,
+      "anchors_0_distmatch": 1.0,
+      "anchors_10_ridge": 0.7837364178058185,
+      "anchors_10_ridge_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_10_procrustes": 0.7837364178058185,
+      "anchors_10_procrustes_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 10,
+      "layer_tgt": 10
+     },
+     "12->12": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 0.5078864353312302,
+      "anchors_0_distmatch": 0.3438485804416404,
+      "anchors_10_ridge": 0.7837364178058185,
+      "anchors_10_ridge_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_10_procrustes": 0.7837364178058185,
+      "anchors_10_procrustes_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 12,
+      "layer_tgt": 12
+     }
+    }
+   },
+   "number": {
+    "n": 4200,
+    "n_train": 3249,
+    "n_test": 951,
+    "layers": {
+     "2->2": {
+      "ceiling_src": 0.9894847528916929,
+      "ceiling_tgt": 0.9894847528916929,
+      "cross_raw": 0.982124079915878,
+      "anchors_0_distmatch": 0.7034700315457413,
+      "anchors_10_ridge": 0.8478794251664915,
+      "anchors_10_ridge_draws": [
+       0.7539,
+       0.9001,
+       0.8896
+      ],
+      "anchors_10_procrustes": 0.8664563617245005,
+      "anchors_10_procrustes_draws": [
+       0.8034,
+       0.9369,
+       0.8591
+      ],
+      "anchors_50_ridge": 0.9894847528916929,
+      "anchors_50_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_50_procrustes": 0.9894847528916929,
+      "anchors_50_procrustes_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_100_ridge": 0.9894847528916929,
+      "anchors_100_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_100_procrustes": 0.9894847528916929,
+      "anchors_100_procrustes_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_ridge": 0.9894847528916929,
+      "anchors_500_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_procrustes": 0.9894847528916929,
+      "anchors_500_procrustes_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_all_ridge": 0.9894847528916929,
+      "anchors_all_ridge_draws": [
+       0.9895
+      ],
+      "anchors_all_procrustes": 0.9894847528916929,
+      "anchors_all_procrustes_draws": [
+       0.9895
+      ],
+      "layer_src": 2,
+      "layer_tgt": 2
+     },
+     "4->4": {
+      "ceiling_src": 0.9894847528916929,
+      "ceiling_tgt": 0.9894847528916929,
+      "cross_raw": 0.9894847528916929,
+      "anchors_0_distmatch": 0.32597266035751843,
+      "anchors_10_ridge": 0.8878373641780581,
+      "anchors_10_ridge_draws": [
+       0.8191,
+       0.9621,
+       0.8822
+      ],
+      "anchors_10_procrustes": 0.8899404135997195,
+      "anchors_10_procrustes_draws": [
+       0.8665,
+       0.9264,
+       0.877
+      ],
+      "anchors_50_ridge": 0.9884332281808622,
+      "anchors_50_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9863
+      ],
+      "anchors_50_procrustes": 0.9894847528916929,
+      "anchors_50_procrustes_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_100_ridge": 0.9894847528916929,
+      "anchors_100_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_100_procrustes": 0.9894847528916929,
+      "anchors_100_procrustes_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_ridge": 0.9894847528916929,
+      "anchors_500_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_procrustes": 0.9894847528916929,
+      "anchors_500_procrustes_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_all_ridge": 0.9894847528916929,
+      "anchors_all_ridge_draws": [
+       0.9895
+      ],
+      "anchors_all_procrustes": 0.9894847528916929,
+      "anchors_all_procrustes_draws": [
+       0.9895
+      ],
+      "layer_src": 4,
+      "layer_tgt": 4
+     },
+     "6->6": {
+      "ceiling_src": 0.9894847528916929,
+      "ceiling_tgt": 0.9894847528916929,
+      "cross_raw": 0.9894847528916929,
+      "anchors_0_distmatch": 0.36908517350157727,
+      "anchors_10_ridge": 0.9863301787592008,
+      "anchors_10_ridge_draws": [
+       0.98,
+       0.9895,
+       0.9895
+      ],
+      "anchors_10_procrustes": 0.9747634069400629,
+      "anchors_10_procrustes_draws": [
+       0.9727,
+       0.9821,
+       0.9695
+      ],
+      "anchors_50_ridge": 0.9884332281808622,
+      "anchors_50_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9863
+      ],
+      "anchors_50_procrustes": 0.9894847528916929,
+      "anchors_50_procrustes_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_100_ridge": 0.9894847528916929,
+      "anchors_100_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_100_procrustes": 0.9894847528916929,
+      "anchors_100_procrustes_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_ridge": 0.9894847528916929,
+      "anchors_500_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_procrustes": 0.9894847528916929,
+      "anchors_500_procrustes_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_all_ridge": 0.9894847528916929,
+      "anchors_all_ridge_draws": [
+       0.9895
+      ],
+      "anchors_all_procrustes": 0.9894847528916929,
+      "anchors_all_procrustes_draws": [
+       0.9895
+      ],
+      "layer_src": 6,
+      "layer_tgt": 6
+     },
+     "8->8": {
+      "ceiling_src": 0.9894847528916929,
+      "ceiling_tgt": 0.9894847528916929,
+      "cross_raw": 0.9852786540483701,
+      "anchors_0_distmatch": 0.5720294426919033,
+      "anchors_10_ridge": 0.9600420609884331,
+      "anchors_10_ridge_draws": [
+       0.9863,
+       0.9895,
+       0.9043
+      ],
+      "anchors_10_procrustes": 0.9446196985629163,
+      "anchors_10_procrustes_draws": [
+       0.9569,
+       0.9821,
+       0.8948
+      ],
+      "anchors_50_ridge": 0.9859796705222572,
+      "anchors_50_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.979
+      ],
+      "anchors_50_procrustes": 0.9870311952330879,
+      "anchors_50_procrustes_draws": [
+       0.9895,
+       0.9895,
+       0.9821
+      ],
+      "anchors_100_ridge": 0.9894847528916929,
+      "anchors_100_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_100_procrustes": 0.9856291622853136,
+      "anchors_100_procrustes_draws": [
+       0.9895,
+       0.9853,
+       0.9821
+      ],
+      "anchors_500_ridge": 0.9894847528916929,
+      "anchors_500_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_procrustes": 0.9842271293375394,
+      "anchors_500_procrustes_draws": [
+       0.9853,
+       0.9853,
+       0.9821
+      ],
+      "anchors_all_ridge": 0.9894847528916929,
+      "anchors_all_ridge_draws": [
+       0.9895
+      ],
+      "anchors_all_procrustes": 0.982124079915878,
+      "anchors_all_procrustes_draws": [
+       0.9821
+      ],
+      "layer_src": 8,
+      "layer_tgt": 8
+     },
+     "10->10": {
+      "ceiling_src": 0.9894847528916929,
+      "ceiling_tgt": 0.9894847528916929,
+      "cross_raw": 0.9894847528916929,
+      "anchors_0_distmatch": 0.8117770767613038,
+      "anchors_10_ridge": 0.9782684893094987,
+      "anchors_10_ridge_draws": [
+       0.9748,
+       0.9863,
+       0.9737
+      ],
+      "anchors_10_procrustes": 0.9758149316508938,
+      "anchors_10_procrustes_draws": [
+       0.9863,
+       0.9664,
+       0.9748
+      ],
+      "anchors_50_ridge": 0.9884332281808622,
+      "anchors_50_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9863
+      ],
+      "anchors_50_procrustes": 0.9761654398878373,
+      "anchors_50_procrustes_draws": [
+       0.9674,
+       0.9863,
+       0.9748
+      ],
+      "anchors_100_ridge": 0.9884332281808622,
+      "anchors_100_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9863
+      ],
+      "anchors_100_procrustes": 0.9810725552050473,
+      "anchors_100_procrustes_draws": [
+       0.9748,
+       0.9863,
+       0.9821
+      ],
+      "anchors_500_ridge": 0.9894847528916929,
+      "anchors_500_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_procrustes": 0.982124079915878,
+      "anchors_500_procrustes_draws": [
+       0.9821,
+       0.9821,
+       0.9821
+      ],
+      "anchors_all_ridge": 0.9894847528916929,
+      "anchors_all_ridge_draws": [
+       0.9895
+      ],
+      "anchors_all_procrustes": 0.982124079915878,
+      "anchors_all_procrustes_draws": [
+       0.9821
+      ],
+      "layer_src": 10,
+      "layer_tgt": 10
+     },
+     "12->12": {
+      "ceiling_src": 0.9894847528916929,
+      "ceiling_tgt": 0.9894847528916929,
+      "cross_raw": 0.5972660357518401,
+      "anchors_0_distmatch": 0.1661409043112513,
+      "anchors_10_ridge": 0.9810725552050473,
+      "anchors_10_ridge_draws": [
+       0.9674,
+       0.9895,
+       0.9863
+      ],
+      "anchors_10_procrustes": 0.9702067998597967,
+      "anchors_10_procrustes_draws": [
+       0.9611,
+       0.9748,
+       0.9748
+      ],
+      "anchors_50_ridge": 0.9859796705222572,
+      "anchors_50_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.979
+      ],
+      "anchors_50_procrustes": 0.9709078163336837,
+      "anchors_50_procrustes_draws": [
+       0.9674,
+       0.9821,
+       0.9632
+      ],
+      "anchors_100_ridge": 0.9859796705222572,
+      "anchors_100_ridge_draws": [
+       0.9821,
+       0.9895,
+       0.9863
+      ],
+      "anchors_100_procrustes": 0.9719593410445144,
+      "anchors_100_procrustes_draws": [
+       0.9674,
+       0.9779,
+       0.9706
+      ],
+      "anchors_500_ridge": 0.9894847528916929,
+      "anchors_500_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_procrustes": 0.9779179810725552,
+      "anchors_500_procrustes_draws": [
+       0.9779,
+       0.9779,
+       0.9779
+      ],
+      "anchors_all_ridge": 0.9894847528916929,
+      "anchors_all_ridge_draws": [
+       0.9895
+      ],
+      "anchors_all_procrustes": 0.9779179810725552,
+      "anchors_all_procrustes_draws": [
+       0.9779
+      ],
+      "layer_src": 12,
+      "layer_tgt": 12
+     }
+    }
+   },
+   "sentiment": {
+    "n": 2872,
+    "n_train": 2010,
+    "n_test": 862,
+    "layers": {
+     "2->2": {
+      "ceiling_src": 0.6496519721577726,
+      "ceiling_tgt": 0.6415313225058005,
+      "cross_raw": 0.5150812064965197,
+      "anchors_0_distmatch": 0.5243619489559165,
+      "anchors_10_ridge": 0.5332559938128384,
+      "anchors_10_ridge_draws": [
+       0.5545,
+       0.478,
+       0.5673
+      ],
+      "anchors_10_procrustes": 0.4980665119876257,
+      "anchors_10_procrustes_draws": [
+       0.4733,
+       0.5174,
+       0.5035
+      ],
+      "anchors_50_ridge": 0.5653518948182522,
+      "anchors_50_ridge_draws": [
+       0.558,
+       0.5777,
+       0.5603
+      ],
+      "anchors_50_procrustes": 0.5309358081979892,
+      "anchors_50_procrustes_draws": [
+       0.5441,
+       0.5104,
+       0.5383
+      ],
+      "anchors_100_ridge": 0.5935808197989173,
+      "anchors_100_ridge_draws": [
+       0.5882,
+       0.6288,
+       0.5638
+      ],
+      "anchors_100_procrustes": 0.5340293890177882,
+      "anchors_100_procrustes_draws": [
+       0.5464,
+       0.5534,
+       0.5023
+      ],
+      "anchors_500_ridge": 0.6349574632637278,
+      "anchors_500_ridge_draws": [
+       0.6497,
+       0.6462,
+       0.609
+      ],
+      "anchors_500_procrustes": 0.5993812838360402,
+      "anchors_500_procrustes_draws": [
+       0.6125,
+       0.6009,
+       0.5847
+      ],
+      "anchors_all_ridge": 0.660092807424594,
+      "anchors_all_ridge_draws": [
+       0.6601
+      ],
+      "anchors_all_procrustes": 0.6438515081206496,
+      "anchors_all_procrustes_draws": [
+       0.6439
+      ],
+      "layer_src": 2,
+      "layer_tgt": 2
+     },
+     "4->4": {
+      "ceiling_src": 0.6832946635730859,
+      "ceiling_tgt": 0.7006960556844548,
+      "cross_raw": 0.6415313225058005,
+      "anchors_0_distmatch": 0.5069605568445475,
+      "anchors_10_ridge": 0.534416086620263,
+      "anchors_10_ridge_draws": [
+       0.5464,
+       0.4791,
+       0.5777
+      ],
+      "anchors_10_procrustes": 0.5344160866202629,
+      "anchors_10_procrustes_draws": [
+       0.5151,
+       0.5151,
+       0.5731
+      ],
+      "anchors_50_ridge": 0.6075019334880124,
+      "anchors_50_ridge_draws": [
+       0.6009,
+       0.6067,
+       0.6148
+      ],
+      "anchors_50_procrustes": 0.5193348801237433,
+      "anchors_50_procrustes_draws": [
+       0.5174,
+       0.522,
+       0.5186
+      ],
+      "anchors_100_ridge": 0.6450116009280743,
+      "anchors_100_ridge_draws": [
+       0.6462,
+       0.6346,
+       0.6543
+      ],
+      "anchors_100_procrustes": 0.5843000773395205,
+      "anchors_100_procrustes_draws": [
+       0.5777,
+       0.5905,
+       0.5847
+      ],
+      "anchors_500_ridge": 0.6875483372003094,
+      "anchors_500_ridge_draws": [
+       0.7262,
+       0.6485,
+       0.6879
+      ],
+      "anchors_500_procrustes": 0.6353441608662026,
+      "anchors_500_procrustes_draws": [
+       0.6543,
+       0.609,
+       0.6427
+      ],
+      "anchors_all_ridge": 0.7006960556844548,
+      "anchors_all_ridge_draws": [
+       0.7007
+      ],
+      "anchors_all_procrustes": 0.6693735498839907,
+      "anchors_all_procrustes_draws": [
+       0.6694
+      ],
+      "layer_src": 4,
+      "layer_tgt": 4
+     },
+     "6->6": {
+      "ceiling_src": 0.7308584686774942,
+      "ceiling_tgt": 0.7076566125290024,
+      "cross_raw": 0.6032482598607889,
+      "anchors_0_distmatch": 0.5092807424593968,
+      "anchors_10_ridge": 0.5348027842227379,
+      "anchors_10_ridge_draws": [
+       0.5441,
+       0.493,
+       0.5673
+      ],
+      "anchors_10_procrustes": 0.5108275328692962,
+      "anchors_10_procrustes_draws": [
+       0.5557,
+       0.4803,
+       0.4965
+      ],
+      "anchors_50_ridge": 0.6488785769528228,
+      "anchors_50_ridge_draws": [
+       0.6473,
+       0.6508,
+       0.6485
+      ],
+      "anchors_50_procrustes": 0.5556844547563805,
+      "anchors_50_procrustes_draws": [
+       0.5568,
+       0.5441,
+       0.5661
+      ],
+      "anchors_100_ridge": 0.6740139211136892,
+      "anchors_100_ridge_draws": [
+       0.6787,
+       0.6682,
+       0.6752
+      ],
+      "anchors_100_procrustes": 0.5904872389791184,
+      "anchors_100_procrustes_draws": [
+       0.6032,
+       0.58,
+       0.5882
+      ],
+      "anchors_500_ridge": 0.7324052590873936,
+      "anchors_500_ridge_draws": [
+       0.7448,
+       0.7088,
+       0.7436
+      ],
+      "anchors_500_procrustes": 0.6604795050270688,
+      "anchors_500_procrustes_draws": [
+       0.6543,
+       0.6392,
+       0.6879
+      ],
+      "anchors_all_ridge": 0.7412993039443155,
+      "anchors_all_ridge_draws": [
+       0.7413
+      ],
+      "anchors_all_procrustes": 0.6937354988399071,
+      "anchors_all_procrustes_draws": [
+       0.6937
+      ],
+      "layer_src": 6,
+      "layer_tgt": 6
+     },
+     "8->8": {
+      "ceiling_src": 0.7389791183294664,
+      "ceiling_tgt": 0.7320185614849188,
+      "cross_raw": 0.6310904872389791,
+      "anchors_0_distmatch": 0.5266821345707656,
+      "anchors_10_ridge": 0.5576179427687549,
+      "anchors_10_ridge_draws": [
+       0.565,
+       0.522,
+       0.5858
+      ],
+      "anchors_10_procrustes": 0.5100541376643465,
+      "anchors_10_procrustes_draws": [
+       0.5522,
+       0.4954,
+       0.4826
+      ],
+      "anchors_50_ridge": 0.6550657385924207,
+      "anchors_50_ridge_draws": [
+       0.6601,
+       0.6601,
+       0.645
+      ],
+      "anchors_50_procrustes": 0.5610982211910286,
+      "anchors_50_procrustes_draws": [
+       0.5116,
+       0.5696,
+       0.6021
+      ],
+      "anchors_100_ridge": 0.7088167053364268,
+      "anchors_100_ridge_draws": [
+       0.7042,
+       0.7216,
+       0.7007
+      ],
+      "anchors_100_procrustes": 0.5920340293890178,
+      "anchors_100_procrustes_draws": [
+       0.5661,
+       0.5916,
+       0.6183
+      ],
+      "anchors_500_ridge": 0.7366589327146172,
+      "anchors_500_ridge_draws": [
+       0.7541,
+       0.7332,
+       0.7227
+      ],
+      "anchors_500_procrustes": 0.6929621036349575,
+      "anchors_500_procrustes_draws": [
+       0.6868,
+       0.6937,
+       0.6984
+      ],
+      "anchors_all_ridge": 0.765661252900232,
+      "anchors_all_ridge_draws": [
+       0.7657
+      ],
+      "anchors_all_procrustes": 0.7134570765661253,
+      "anchors_all_procrustes_draws": [
+       0.7135
+      ],
+      "layer_src": 8,
+      "layer_tgt": 8
+     },
+     "10->10": {
+      "ceiling_src": 0.7099767981438515,
+      "ceiling_tgt": 0.7389791183294664,
+      "cross_raw": 0.5835266821345708,
+      "anchors_0_distmatch": 0.49071925754060325,
+      "anchors_10_ridge": 0.546017014694509,
+      "anchors_10_ridge_draws": [
+       0.5661,
+       0.5186,
+       0.5534
+      ],
+      "anchors_10_procrustes": 0.5204949729311679,
+      "anchors_10_procrustes_draws": [
+       0.5534,
+       0.4872,
+       0.5209
+      ],
+      "anchors_50_ridge": 0.6368909512761021,
+      "anchors_50_ridge_draws": [
+       0.6288,
+       0.6265,
+       0.6555
+      ],
+      "anchors_50_procrustes": 0.5761794276875483,
+      "anchors_50_procrustes_draws": [
+       0.5847,
+       0.58,
+       0.5638
+      ],
+      "anchors_100_ridge": 0.6956689868522815,
+      "anchors_100_ridge_draws": [
+       0.6613,
+       0.7158,
+       0.71
+      ],
+      "anchors_100_procrustes": 0.6175560711523588,
+      "anchors_100_procrustes_draws": [
+       0.6206,
+       0.6311,
+       0.6009
+      ],
+      "anchors_500_ridge": 0.7277648878576953,
+      "anchors_500_ridge_draws": [
+       0.7309,
+       0.7216,
+       0.7309
+      ],
+      "anchors_500_procrustes": 0.6670533642691415,
+      "anchors_500_procrustes_draws": [
+       0.6555,
+       0.6566,
+       0.6891
+      ],
+      "anchors_all_ridge": 0.7575406032482599,
+      "anchors_all_ridge_draws": [
+       0.7575
+      ],
+      "anchors_all_procrustes": 0.7122969837587007,
+      "anchors_all_procrustes_draws": [
+       0.7123
+      ],
+      "layer_src": 10,
+      "layer_tgt": 10
+     },
+     "12->12": {
+      "ceiling_src": 0.7169373549883991,
+      "ceiling_tgt": 0.7320185614849188,
+      "cross_raw": 0.5904872389791184,
+      "anchors_0_distmatch": 0.5498839907192575,
+      "anchors_10_ridge": 0.5467904098994586,
+      "anchors_10_ridge_draws": [
+       0.5209,
+       0.58,
+       0.5394
+      ],
+      "anchors_10_procrustes": 0.5123743232791956,
+      "anchors_10_procrustes_draws": [
+       0.5139,
+       0.4826,
+       0.5406
+      ],
+      "anchors_50_ridge": 0.6488785769528229,
+      "anchors_50_ridge_draws": [
+       0.6311,
+       0.6694,
+       0.6462
+      ],
+      "anchors_50_procrustes": 0.5332559938128384,
+      "anchors_50_procrustes_draws": [
+       0.5302,
+       0.5638,
+       0.5058
+      ],
+      "anchors_100_ridge": 0.6747873163186388,
+      "anchors_100_ridge_draws": [
+       0.6497,
+       0.6914,
+       0.6833
+      ],
+      "anchors_100_procrustes": 0.6109822119102861,
+      "anchors_100_procrustes_draws": [
+       0.5835,
+       0.645,
+       0.6044
+      ],
+      "anchors_500_ridge": 0.6921887084300078,
+      "anchors_500_ridge_draws": [
+       0.6984,
+       0.6798,
+       0.6984
+      ],
+      "anchors_500_procrustes": 0.6755607115235884,
+      "anchors_500_procrustes_draws": [
+       0.6856,
+       0.6671,
+       0.674
+      ],
+      "anchors_all_ridge": 0.7215777262180975,
+      "anchors_all_ridge_draws": [
+       0.7216
+      ],
+      "anchors_all_procrustes": 0.6786542923433875,
+      "anchors_all_procrustes_draws": [
+       0.6787
+      ],
+      "layer_src": 12,
+      "layer_tgt": 12
+     }
+    }
+   }
+  },
+  "pythia-160m-deduped->pythia-160m": {
+   "animal_identity": {
+    "n": 1462,
+    "n_train": 1166,
+    "n_test": 296,
+    "layers": {
+     "2->2": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 1.0,
+      "anchors_0_distmatch": 0.5168918918918919,
+      "anchors_10_ridge": 0.8862612612612613,
+      "anchors_10_ridge_draws": [
+       1.0,
+       0.8345,
+       0.8243
+      ],
+      "anchors_10_procrustes": 0.8862612612612613,
+      "anchors_10_procrustes_draws": [
+       1.0,
+       0.8345,
+       0.8243
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 2,
+      "layer_tgt": 2
+     },
+     "4->4": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 1.0,
+      "anchors_0_distmatch": 0.6655405405405406,
+      "anchors_10_ridge": 0.8862612612612613,
+      "anchors_10_ridge_draws": [
+       1.0,
+       0.8345,
+       0.8243
+      ],
+      "anchors_10_procrustes": 0.8851351351351351,
+      "anchors_10_procrustes_draws": [
+       1.0,
+       0.8311,
+       0.8243
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 4,
+      "layer_tgt": 4
+     },
+     "6->6": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 1.0,
+      "anchors_0_distmatch": 0.5168918918918919,
+      "anchors_10_ridge": 0.8862612612612613,
+      "anchors_10_ridge_draws": [
+       1.0,
+       0.8345,
+       0.8243
+      ],
+      "anchors_10_procrustes": 0.8862612612612613,
+      "anchors_10_procrustes_draws": [
+       1.0,
+       0.8345,
+       0.8243
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 6,
+      "layer_tgt": 6
+     },
+     "8->8": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 1.0,
+      "anchors_0_distmatch": 0.15202702702702703,
+      "anchors_10_ridge": 0.8862612612612613,
+      "anchors_10_ridge_draws": [
+       1.0,
+       0.8345,
+       0.8243
+      ],
+      "anchors_10_procrustes": 0.8862612612612613,
+      "anchors_10_procrustes_draws": [
+       1.0,
+       0.8345,
+       0.8243
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 8,
+      "layer_tgt": 8
+     },
+     "10->10": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 0.652027027027027,
+      "anchors_0_distmatch": 0.6486486486486487,
+      "anchors_10_ridge": 0.8322072072072073,
+      "anchors_10_ridge_draws": [
+       1.0,
+       0.8209,
+       0.6757
+      ],
+      "anchors_10_procrustes": 0.8186936936936936,
+      "anchors_10_procrustes_draws": [
+       1.0,
+       0.7804,
+       0.6757
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 10,
+      "layer_tgt": 10
+     },
+     "12->12": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 0.17567567567567569,
+      "anchors_0_distmatch": 0.24662162162162163,
+      "anchors_10_ridge": 0.8051801801801801,
+      "anchors_10_ridge_draws": [
+       0.9932,
+       0.7331,
+       0.6892
+      ],
+      "anchors_10_procrustes": 0.786036036036036,
+      "anchors_10_procrustes_draws": [
+       0.9932,
+       0.723,
+       0.6419
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 12,
+      "layer_tgt": 12
+     }
+    }
+   },
+   "colour": {
+    "n": 4200,
+    "n_train": 3249,
+    "n_test": 951,
+    "layers": {
+     "2->2": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 0.6729758149316509,
+      "anchors_0_distmatch": 0.48475289169295477,
+      "anchors_10_ridge": 0.7837364178058185,
+      "anchors_10_ridge_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_10_procrustes": 0.7837364178058185,
+      "anchors_10_procrustes_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 2,
+      "layer_tgt": 2
+     },
+     "4->4": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 1.0,
+      "anchors_0_distmatch": 0.32597266035751843,
+      "anchors_10_ridge": 0.7837364178058185,
+      "anchors_10_ridge_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_10_procrustes": 0.7837364178058185,
+      "anchors_10_procrustes_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 4,
+      "layer_tgt": 4
+     },
+     "6->6": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 1.0,
+      "anchors_0_distmatch": 0.6635120925341745,
+      "anchors_10_ridge": 0.7837364178058185,
+      "anchors_10_ridge_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_10_procrustes": 0.7837364178058185,
+      "anchors_10_procrustes_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 6,
+      "layer_tgt": 6
+     },
+     "8->8": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 0.8412197686645636,
+      "anchors_0_distmatch": 0.6529968454258676,
+      "anchors_10_ridge": 0.7837364178058185,
+      "anchors_10_ridge_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_10_procrustes": 0.7837364178058185,
+      "anchors_10_procrustes_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 8,
+      "layer_tgt": 8
+     },
+     "10->10": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 1.0,
+      "anchors_0_distmatch": 1.0,
+      "anchors_10_ridge": 0.7837364178058185,
+      "anchors_10_ridge_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_10_procrustes": 0.7837364178058185,
+      "anchors_10_procrustes_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 10,
+      "layer_tgt": 10
+     },
+     "12->12": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": 0.17875920084121977,
+      "anchors_0_distmatch": 0.17875920084121977,
+      "anchors_10_ridge": 0.7837364178058185,
+      "anchors_10_ridge_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_10_procrustes": 0.7837364178058185,
+      "anchors_10_procrustes_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_50_procrustes": 1.0,
+      "anchors_50_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_procrustes": 1.0,
+      "anchors_100_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_procrustes": 1.0,
+      "anchors_500_procrustes_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "anchors_all_procrustes": 1.0,
+      "anchors_all_procrustes_draws": [
+       1.0
+      ],
+      "layer_src": 12,
+      "layer_tgt": 12
+     }
+    }
+   },
+   "number": {
+    "n": 4200,
+    "n_train": 3249,
+    "n_test": 951,
+    "layers": {
+     "2->2": {
+      "ceiling_src": 0.9894847528916929,
+      "ceiling_tgt": 0.9894847528916929,
+      "cross_raw": 0.9674027339642481,
+      "anchors_0_distmatch": 0.8107255520504731,
+      "anchors_10_ridge": 0.807570977917981,
+      "anchors_10_ridge_draws": [
+       0.714,
+       0.8696,
+       0.8391
+      ],
+      "anchors_10_procrustes": 0.8152821591307395,
+      "anchors_10_procrustes_draws": [
+       0.8086,
+       0.8686,
+       0.7687
+      ],
+      "anchors_50_ridge": 0.9870311952330879,
+      "anchors_50_ridge_draws": [
+       0.9821,
+       0.9895,
+       0.9895
+      ],
+      "anchors_50_procrustes": 0.9688047669120223,
+      "anchors_50_procrustes_draws": [
+       0.9611,
+       0.9779,
+       0.9674
+      ],
+      "anchors_100_ridge": 0.9894847528916929,
+      "anchors_100_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_100_procrustes": 0.9649491763056431,
+      "anchors_100_procrustes_draws": [
+       0.96,
+       0.9642,
+       0.9706
+      ],
+      "anchors_500_ridge": 0.9894847528916929,
+      "anchors_500_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_procrustes": 0.9684542586750787,
+      "anchors_500_procrustes_draws": [
+       0.9642,
+       0.9706,
+       0.9706
+      ],
+      "anchors_all_ridge": 0.9894847528916929,
+      "anchors_all_ridge_draws": [
+       0.9895
+      ],
+      "anchors_all_procrustes": 0.9568874868559412,
+      "anchors_all_procrustes_draws": [
+       0.9569
+      ],
+      "layer_src": 2,
+      "layer_tgt": 2
+     },
+     "4->4": {
+      "ceiling_src": 0.9894847528916929,
+      "ceiling_tgt": 0.9894847528916929,
+      "cross_raw": 0.9568874868559412,
+      "anchors_0_distmatch": 0.4637223974763407,
+      "anchors_10_ridge": 0.8503329828250964,
+      "anchors_10_ridge_draws": [
+       0.7571,
+       0.9285,
+       0.8654
+      ],
+      "anchors_10_procrustes": 0.8706624605678234,
+      "anchors_10_procrustes_draws": [
+       0.7792,
+       0.9243,
+       0.9085
+      ],
+      "anchors_50_ridge": 0.9814230634419908,
+      "anchors_50_ridge_draws": [
+       0.9716,
+       0.9832,
+       0.9895
+      ],
+      "anchors_50_procrustes": 0.9621451104100945,
+      "anchors_50_procrustes_draws": [
+       0.9611,
+       0.9611,
+       0.9642
+      ],
+      "anchors_100_ridge": 0.9894847528916929,
+      "anchors_100_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_100_procrustes": 0.959341044514546,
+      "anchors_100_procrustes_draws": [
+       0.9569,
+       0.9569,
+       0.9642
+      ],
+      "anchors_500_ridge": 0.9894847528916929,
+      "anchors_500_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_procrustes": 0.9610935856992638,
+      "anchors_500_procrustes_draws": [
+       0.9611,
+       0.9611,
+       0.9611
+      ],
+      "anchors_all_ridge": 0.9894847528916929,
+      "anchors_all_ridge_draws": [
+       0.9895
+      ],
+      "anchors_all_procrustes": 0.961093585699264,
+      "anchors_all_procrustes_draws": [
+       0.9611
+      ],
+      "layer_src": 4,
+      "layer_tgt": 4
+     },
+     "6->6": {
+      "ceiling_src": 0.9894847528916929,
+      "ceiling_tgt": 0.9894847528916929,
+      "cross_raw": 0.9568874868559412,
+      "anchors_0_distmatch": 0.45110410094637227,
+      "anchors_10_ridge": 0.9530318962495619,
+      "anchors_10_ridge_draws": [
+       0.9495,
+       0.9758,
+       0.9338
+      ],
+      "anchors_10_procrustes": 0.9551349456712233,
+      "anchors_10_procrustes_draws": [
+       0.9369,
+       0.9569,
+       0.9716
+      ],
+      "anchors_50_ridge": 0.9824745881528215,
+      "anchors_50_ridge_draws": [
+       0.9758,
+       0.9895,
+       0.9821
+      ],
+      "anchors_50_procrustes": 0.9684542586750787,
+      "anchors_50_procrustes_draws": [
+       0.9685,
+       0.9685,
+       0.9685
+      ],
+      "anchors_100_ridge": 0.9845776375744829,
+      "anchors_100_ridge_draws": [
+       0.9821,
+       0.9895,
+       0.9821
+      ],
+      "anchors_100_procrustes": 0.9645986680686995,
+      "anchors_100_procrustes_draws": [
+       0.9642,
+       0.9642,
+       0.9653
+      ],
+      "anchors_500_ridge": 0.9894847528916929,
+      "anchors_500_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_procrustes": 0.9684542586750787,
+      "anchors_500_procrustes_draws": [
+       0.9685,
+       0.9685,
+       0.9685
+      ],
+      "anchors_all_ridge": 0.9894847528916929,
+      "anchors_all_ridge_draws": [
+       0.9895
+      ],
+      "anchors_all_procrustes": 0.9684542586750788,
+      "anchors_all_procrustes_draws": [
+       0.9685
+      ],
+      "layer_src": 6,
+      "layer_tgt": 6
+     },
+     "8->8": {
+      "ceiling_src": 0.9894847528916929,
+      "ceiling_tgt": 0.9894847528916929,
+      "cross_raw": 0.9053627760252366,
+      "anchors_0_distmatch": 0.6025236593059937,
+      "anchors_10_ridge": 0.9533824044865055,
+      "anchors_10_ridge_draws": [
+       0.9443,
+       0.9758,
+       0.9401
+      ],
+      "anchors_10_procrustes": 0.9691552751489659,
+      "anchors_10_procrustes_draws": [
+       0.9653,
+       0.9758,
+       0.9664
+      ],
+      "anchors_50_ridge": 0.9786189975464423,
+      "anchors_50_ridge_draws": [
+       0.9642,
+       0.9895,
+       0.9821
+      ],
+      "anchors_50_procrustes": 0.9775674728356116,
+      "anchors_50_procrustes_draws": [
+       0.9821,
+       0.9748,
+       0.9758
+      ],
+      "anchors_100_ridge": 0.9845776375744829,
+      "anchors_100_ridge_draws": [
+       0.9821,
+       0.9895,
+       0.9821
+      ],
+      "anchors_100_procrustes": 0.9709078163336838,
+      "anchors_100_procrustes_draws": [
+       0.9685,
+       0.9685,
+       0.9758
+      ],
+      "anchors_500_ridge": 0.9894847528916929,
+      "anchors_500_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_procrustes": 0.9684542586750787,
+      "anchors_500_procrustes_draws": [
+       0.9685,
+       0.9685,
+       0.9685
+      ],
+      "anchors_all_ridge": 0.9894847528916929,
+      "anchors_all_ridge_draws": [
+       0.9895
+      ],
+      "anchors_all_procrustes": 0.9684542586750788,
+      "anchors_all_procrustes_draws": [
+       0.9685
+      ],
+      "layer_src": 8,
+      "layer_tgt": 8
+     },
+     "10->10": {
+      "ceiling_src": 0.9894847528916929,
+      "ceiling_tgt": 0.9894847528916929,
+      "cross_raw": 0.964248159831756,
+      "anchors_0_distmatch": 0.8023133543638276,
+      "anchors_10_ridge": 0.9726603575184017,
+      "anchors_10_ridge_draws": [
+       0.9832,
+       0.9758,
+       0.959
+      ],
+      "anchors_10_procrustes": 0.9747634069400631,
+      "anchors_10_procrustes_draws": [
+       0.9832,
+       0.9737,
+       0.9674
+      ],
+      "anchors_50_ridge": 0.9786189975464423,
+      "anchors_50_ridge_draws": [
+       0.9642,
+       0.9895,
+       0.9821
+      ],
+      "anchors_50_procrustes": 0.9894847528916929,
+      "anchors_50_procrustes_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_100_ridge": 0.9845776375744829,
+      "anchors_100_ridge_draws": [
+       0.9821,
+       0.9895,
+       0.9821
+      ],
+      "anchors_100_procrustes": 0.9873817034700315,
+      "anchors_100_procrustes_draws": [
+       0.9895,
+       0.9832,
+       0.9895
+      ],
+      "anchors_500_ridge": 0.9894847528916929,
+      "anchors_500_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_procrustes": 0.9852786540483701,
+      "anchors_500_procrustes_draws": [
+       0.9895,
+       0.9832,
+       0.9832
+      ],
+      "anchors_all_ridge": 0.9894847528916929,
+      "anchors_all_ridge_draws": [
+       0.9895
+      ],
+      "anchors_all_procrustes": 0.9894847528916929,
+      "anchors_all_procrustes_draws": [
+       0.9895
+      ],
+      "layer_src": 10,
+      "layer_tgt": 10
+     },
+     "12->12": {
+      "ceiling_src": 0.9894847528916929,
+      "ceiling_tgt": 0.9894847528916929,
+      "cross_raw": 0.9894847528916929,
+      "anchors_0_distmatch": 0.1366982124079916,
+      "anchors_10_ridge": 0.9800210304942166,
+      "anchors_10_ridge_draws": [
+       0.9685,
+       0.9821,
+       0.9895
+      ],
+      "anchors_10_procrustes": 0.967402733964248,
+      "anchors_10_procrustes_draws": [
+       0.9685,
+       0.9895,
+       0.9443
+      ],
+      "anchors_50_ridge": 0.9845776375744829,
+      "anchors_50_ridge_draws": [
+       0.9821,
+       0.9895,
+       0.9821
+      ],
+      "anchors_50_procrustes": 0.9894847528916929,
+      "anchors_50_procrustes_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_100_ridge": 0.9845776375744829,
+      "anchors_100_ridge_draws": [
+       0.9821,
+       0.9895,
+       0.9821
+      ],
+      "anchors_100_procrustes": 0.9894847528916929,
+      "anchors_100_procrustes_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_ridge": 0.9894847528916929,
+      "anchors_500_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_procrustes": 0.9894847528916929,
+      "anchors_500_procrustes_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_all_ridge": 0.9894847528916929,
+      "anchors_all_ridge_draws": [
+       0.9895
+      ],
+      "anchors_all_procrustes": 0.9894847528916929,
+      "anchors_all_procrustes_draws": [
+       0.9895
+      ],
+      "layer_src": 12,
+      "layer_tgt": 12
+     }
+    }
+   },
+   "sentiment": {
+    "n": 2872,
+    "n_train": 2010,
+    "n_test": 862,
+    "layers": {
+     "2->2": {
+      "ceiling_src": 0.6415313225058005,
+      "ceiling_tgt": 0.6496519721577726,
+      "cross_raw": 0.5765661252900232,
+      "anchors_0_distmatch": 0.525522041763341,
+      "anchors_10_ridge": 0.5371229698375869,
+      "anchors_10_ridge_draws": [
+       0.5487,
+       0.507,
+       0.5557
+      ],
+      "anchors_10_procrustes": 0.5112142304717712,
+      "anchors_10_procrustes_draws": [
+       0.4919,
+       0.5139,
+       0.5278
+      ],
+      "anchors_50_ridge": 0.5754060324825986,
+      "anchors_50_ridge_draws": [
+       0.529,
+       0.6056,
+       0.5916
+      ],
+      "anchors_50_procrustes": 0.5340293890177881,
+      "anchors_50_procrustes_draws": [
+       0.5418,
+       0.536,
+       0.5244
+      ],
+      "anchors_100_ridge": 0.5877803557617942,
+      "anchors_100_ridge_draws": [
+       0.5812,
+       0.5893,
+       0.5928
+      ],
+      "anchors_100_procrustes": 0.5251353441608662,
+      "anchors_100_procrustes_draws": [
+       0.5197,
+       0.5441,
+       0.5116
+      ],
+      "anchors_500_ridge": 0.6299303944315545,
+      "anchors_500_ridge_draws": [
+       0.6137,
+       0.6462,
+       0.6299
+      ],
+      "anchors_500_procrustes": 0.6109822119102861,
+      "anchors_500_procrustes_draws": [
+       0.5986,
+       0.6357,
+       0.5986
+      ],
+      "anchors_all_ridge": 0.648491879350348,
+      "anchors_all_ridge_draws": [
+       0.6485
+      ],
+      "anchors_all_procrustes": 0.6252900232018561,
+      "anchors_all_procrustes_draws": [
+       0.6253
+      ],
+      "layer_src": 2,
+      "layer_tgt": 2
+     },
+     "4->4": {
+      "ceiling_src": 0.7006960556844548,
+      "ceiling_tgt": 0.6832946635730859,
+      "cross_raw": 0.5974477958236659,
+      "anchors_0_distmatch": 0.5139211136890951,
+      "anchors_10_ridge": 0.5297757153905646,
+      "anchors_10_ridge_draws": [
+       0.5371,
+       0.4838,
+       0.5684
+      ],
+      "anchors_10_procrustes": 0.5054137664346481,
+      "anchors_10_procrustes_draws": [
+       0.5139,
+       0.4838,
+       0.5186
+      ],
+      "anchors_50_ridge": 0.5966744006187161,
+      "anchors_50_ridge_draws": [
+       0.6183,
+       0.5812,
+       0.5905
+      ],
+      "anchors_50_procrustes": 0.5703789636504254,
+      "anchors_50_procrustes_draws": [
+       0.5812,
+       0.5696,
+       0.5603
+      ],
+      "anchors_100_ridge": 0.6465583913379738,
+      "anchors_100_ridge_draws": [
+       0.6323,
+       0.6485,
+       0.6589
+      ],
+      "anchors_100_procrustes": 0.5754060324825986,
+      "anchors_100_procrustes_draws": [
+       0.5464,
+       0.5766,
+       0.6032
+      ],
+      "anchors_500_ridge": 0.6724671307037897,
+      "anchors_500_ridge_draws": [
+       0.652,
+       0.6705,
+       0.6949
+      ],
+      "anchors_500_procrustes": 0.62877030162413,
+      "anchors_500_procrustes_draws": [
+       0.6206,
+       0.6195,
+       0.6462
+      ],
+      "anchors_all_ridge": 0.6867749419953596,
+      "anchors_all_ridge_draws": [
+       0.6868
+      ],
+      "anchors_all_procrustes": 0.6786542923433875,
+      "anchors_all_procrustes_draws": [
+       0.6787
+      ],
+      "layer_src": 4,
+      "layer_tgt": 4
+     },
+     "6->6": {
+      "ceiling_src": 0.7076566125290024,
+      "ceiling_tgt": 0.7308584686774942,
+      "cross_raw": 0.5719257540603249,
+      "anchors_0_distmatch": 0.5464037122969838,
+      "anchors_10_ridge": 0.5042536736272235,
+      "anchors_10_ridge_draws": [
+       0.478,
+       0.4455,
+       0.5893
+      ],
+      "anchors_10_procrustes": 0.49071925754060325,
+      "anchors_10_procrustes_draws": [
+       0.4745,
+       0.4234,
+       0.5742
+      ],
+      "anchors_50_ridge": 0.6380510440835266,
+      "anchors_50_ridge_draws": [
+       0.609,
+       0.6543,
+       0.6508
+      ],
+      "anchors_50_procrustes": 0.5823665893271461,
+      "anchors_50_procrustes_draws": [
+       0.5731,
+       0.5916,
+       0.5824
+      ],
+      "anchors_100_ridge": 0.6867749419953597,
+      "anchors_100_ridge_draws": [
+       0.6601,
+       0.6949,
+       0.7053
+      ],
+      "anchors_100_procrustes": 0.5970610982211911,
+      "anchors_100_procrustes_draws": [
+       0.5708,
+       0.6044,
+       0.616
+      ],
+      "anchors_500_ridge": 0.7494199535962878,
+      "anchors_500_ridge_draws": [
+       0.7332,
+       0.7459,
+       0.7691
+      ],
+      "anchors_500_procrustes": 0.6921887084300078,
+      "anchors_500_procrustes_draws": [
+       0.6961,
+       0.6868,
+       0.6937
+      ],
+      "anchors_all_ridge": 0.7668213457076566,
+      "anchors_all_ridge_draws": [
+       0.7668
+      ],
+      "anchors_all_procrustes": 0.7262180974477959,
+      "anchors_all_procrustes_draws": [
+       0.7262
+      ],
+      "layer_src": 6,
+      "layer_tgt": 6
+     },
+     "8->8": {
+      "ceiling_src": 0.7320185614849188,
+      "ceiling_tgt": 0.7389791183294664,
+      "cross_raw": 0.5974477958236659,
+      "anchors_0_distmatch": 0.5603248259860789,
+      "anchors_10_ridge": 0.5835266821345707,
+      "anchors_10_ridge_draws": [
+       0.5603,
+       0.5893,
+       0.6009
+      ],
+      "anchors_10_procrustes": 0.5522041763341067,
+      "anchors_10_procrustes_draws": [
+       0.5104,
+       0.5638,
+       0.5824
+      ],
+      "anchors_50_ridge": 0.6577726218097447,
+      "anchors_50_ridge_draws": [
+       0.6566,
+       0.6647,
+       0.652
+      ],
+      "anchors_50_procrustes": 0.5881670533642692,
+      "anchors_50_procrustes_draws": [
+       0.6021,
+       0.5661,
+       0.5963
+      ],
+      "anchors_100_ridge": 0.6844547563805105,
+      "anchors_100_ridge_draws": [
+       0.6787,
+       0.6729,
+       0.7019
+      ],
+      "anchors_100_procrustes": 0.5997679814385151,
+      "anchors_100_procrustes_draws": [
+       0.5522,
+       0.5928,
+       0.6543
+      ],
+      "anchors_500_ridge": 0.7409126063418406,
+      "anchors_500_ridge_draws": [
+       0.7309,
+       0.7332,
+       0.7587
+      ],
+      "anchors_500_procrustes": 0.6902552204176334,
+      "anchors_500_procrustes_draws": [
+       0.6845,
+       0.6891,
+       0.6972
+      ],
+      "anchors_all_ridge": 0.771461716937355,
+      "anchors_all_ridge_draws": [
+       0.7715
+      ],
+      "anchors_all_procrustes": 0.7250580046403712,
+      "anchors_all_procrustes_draws": [
+       0.7251
+      ],
+      "layer_src": 8,
+      "layer_tgt": 8
+     },
+     "10->10": {
+      "ceiling_src": 0.7389791183294664,
+      "ceiling_tgt": 0.7099767981438515,
+      "cross_raw": 0.5580046403712297,
+      "anchors_0_distmatch": 0.5092807424593968,
+      "anchors_10_ridge": 0.5533642691415314,
+      "anchors_10_ridge_draws": [
+       0.5348,
+       0.536,
+       0.5893
+      ],
+      "anchors_10_procrustes": 0.5568445475638051,
+      "anchors_10_procrustes_draws": [
+       0.5418,
+       0.5568,
+       0.5719
+      ],
+      "anchors_50_ridge": 0.6577726218097447,
+      "anchors_50_ridge_draws": [
+       0.6439,
+       0.6775,
+       0.652
+      ],
+      "anchors_50_procrustes": 0.5556844547563805,
+      "anchors_50_procrustes_draws": [
+       0.5325,
+       0.5592,
+       0.5754
+      ],
+      "anchors_100_ridge": 0.688321732405259,
+      "anchors_100_ridge_draws": [
+       0.6659,
+       0.6937,
+       0.7053
+      ],
+      "anchors_100_procrustes": 0.617169373549884,
+      "anchors_100_procrustes_draws": [
+       0.6195,
+       0.6067,
+       0.6253
+      ],
+      "anchors_500_ridge": 0.7184841453982985,
+      "anchors_500_ridge_draws": [
+       0.7146,
+       0.7169,
+       0.7239
+      ],
+      "anchors_500_procrustes": 0.677107501933488,
+      "anchors_500_procrustes_draws": [
+       0.7053,
+       0.6508,
+       0.6752
+      ],
+      "anchors_all_ridge": 0.7552204176334106,
+      "anchors_all_ridge_draws": [
+       0.7552
+      ],
+      "anchors_all_procrustes": 0.7041763341067285,
+      "anchors_all_procrustes_draws": [
+       0.7042
+      ],
+      "layer_src": 10,
+      "layer_tgt": 10
+     },
+     "12->12": {
+      "ceiling_src": 0.7320185614849188,
+      "ceiling_tgt": 0.7169373549883991,
+      "cross_raw": 0.4617169373549884,
+      "anchors_0_distmatch": 0.4918793503480278,
+      "anchors_10_ridge": 0.5692188708430007,
+      "anchors_10_ridge_draws": [
+       0.5336,
+       0.5731,
+       0.6009
+      ],
+      "anchors_10_procrustes": 0.5444702242846094,
+      "anchors_10_procrustes_draws": [
+       0.5174,
+       0.5754,
+       0.5406
+      ],
+      "anchors_50_ridge": 0.6539056457849962,
+      "anchors_50_ridge_draws": [
+       0.6624,
+       0.6647,
+       0.6346
+      ],
+      "anchors_50_procrustes": 0.5603248259860789,
+      "anchors_50_procrustes_draws": [
+       0.5731,
+       0.565,
+       0.5429
+      ],
+      "anchors_100_ridge": 0.6802010827532868,
+      "anchors_100_ridge_draws": [
+       0.6508,
+       0.6949,
+       0.6949
+      ],
+      "anchors_100_procrustes": 0.5947409126063418,
+      "anchors_100_procrustes_draws": [
+       0.5696,
+       0.6032,
+       0.6114
+      ],
+      "anchors_500_ridge": 0.7064965197215777,
+      "anchors_500_ridge_draws": [
+       0.6903,
+       0.7123,
+       0.7169
+      ],
+      "anchors_500_procrustes": 0.6813611755607115,
+      "anchors_500_procrustes_draws": [
+       0.6845,
+       0.6717,
+       0.6879
+      ],
+      "anchors_all_ridge": 0.7366589327146171,
+      "anchors_all_ridge_draws": [
+       0.7367
+      ],
+      "anchors_all_procrustes": 0.6844547563805105,
+      "anchors_all_procrustes_draws": [
+       0.6845
+      ],
+      "layer_src": 12,
+      "layer_tgt": 12
+     }
+    }
+   }
+  }
+ },
+ "ii": {
+  "pythia-70m->pythia-410m": {
+   "animal_identity": {
+    "n": 1462,
+    "n_train": 1166,
+    "n_test": 296,
+    "layers": {
+     "0->0": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": null,
+      "anchors_0_distmatch": null,
+      "anchors_10_ridge": 0.3795045045045045,
+      "anchors_10_ridge_draws": [
+       0.6486,
+       0.1655,
+       0.3243
+      ],
+      "anchors_50_ridge": 0.9470720720720721,
+      "anchors_50_ridge_draws": [
+       1.0,
+       0.8412,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "layer_src": 0,
+      "layer_tgt": 0
+     },
+     "2->8": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": null,
+      "anchors_0_distmatch": null,
+      "anchors_10_ridge": 0.8772522522522522,
+      "anchors_10_ridge_draws": [
+       1.0,
+       0.8345,
+       0.7973
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "layer_src": 2,
+      "layer_tgt": 8
+     },
+     "4->16": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": null,
+      "anchors_0_distmatch": null,
+      "anchors_10_ridge": 0.8862612612612613,
+      "anchors_10_ridge_draws": [
+       1.0,
+       0.8345,
+       0.8243
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "layer_src": 4,
+      "layer_tgt": 16
+     },
+     "6->24": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": null,
+      "anchors_0_distmatch": null,
+      "anchors_10_ridge": 0.8164414414414414,
+      "anchors_10_ridge_draws": [
+       0.9595,
+       0.8345,
+       0.6554
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "layer_src": 6,
+      "layer_tgt": 24
+     }
+    }
+   },
+   "colour": {
+    "n": 4200,
+    "n_train": 3249,
+    "n_test": 951,
+    "layers": {
+     "0->0": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": null,
+      "anchors_0_distmatch": null,
+      "anchors_10_ridge": 0.2236242551699965,
+      "anchors_10_ridge_draws": [
+       0.327,
+       0.1651,
+       0.1788
+      ],
+      "anchors_50_ridge": 0.9463722397476341,
+      "anchors_50_ridge_draws": [
+       1.0,
+       0.8391,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "layer_src": 0,
+      "layer_tgt": 0
+     },
+     "2->8": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": null,
+      "anchors_0_distmatch": null,
+      "anchors_10_ridge": 0.7837364178058185,
+      "anchors_10_ridge_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "layer_src": 2,
+      "layer_tgt": 8
+     },
+     "4->16": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": null,
+      "anchors_0_distmatch": null,
+      "anchors_10_ridge": 0.7837364178058185,
+      "anchors_10_ridge_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "layer_src": 4,
+      "layer_tgt": 16
+     },
+     "6->24": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": null,
+      "anchors_0_distmatch": null,
+      "anchors_10_ridge": 0.7837364178058185,
+      "anchors_10_ridge_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "layer_src": 6,
+      "layer_tgt": 24
+     }
+    }
+   },
+   "number": {
+    "n": 4200,
+    "n_train": 3249,
+    "n_test": 951,
+    "layers": {
+     "0->0": {
+      "ceiling_src": 0.9894847528916929,
+      "ceiling_tgt": 0.9894847528916929,
+      "cross_raw": null,
+      "anchors_0_distmatch": null,
+      "anchors_10_ridge": 0.5604626708727655,
+      "anchors_10_ridge_draws": [
+       0.5973,
+       0.5973,
+       0.4869
+      ],
+      "anchors_50_ridge": 0.6926042762004907,
+      "anchors_50_ridge_draws": [
+       0.7108,
+       0.654,
+       0.7129
+      ],
+      "anchors_100_ridge": 0.9365580091132143,
+      "anchors_100_ridge_draws": [
+       0.9811,
+       0.9422,
+       0.8864
+      ],
+      "anchors_500_ridge": 0.9894847528916929,
+      "anchors_500_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_all_ridge": 0.9894847528916929,
+      "anchors_all_ridge_draws": [
+       0.9895
+      ],
+      "layer_src": 0,
+      "layer_tgt": 0
+     },
+     "2->8": {
+      "ceiling_src": 0.9894847528916929,
+      "ceiling_tgt": 0.9894847528916929,
+      "cross_raw": null,
+      "anchors_0_distmatch": null,
+      "anchors_10_ridge": 0.8356116368734665,
+      "anchors_10_ridge_draws": [
+       0.796,
+       0.9012,
+       0.8097
+      ],
+      "anchors_50_ridge": 0.9845776375744829,
+      "anchors_50_ridge_draws": [
+       0.9821,
+       0.9895,
+       0.9821
+      ],
+      "anchors_100_ridge": 0.9870311952330879,
+      "anchors_100_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9821
+      ],
+      "anchors_500_ridge": 0.9894847528916929,
+      "anchors_500_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_all_ridge": 0.9894847528916929,
+      "anchors_all_ridge_draws": [
+       0.9895
+      ],
+      "layer_src": 2,
+      "layer_tgt": 8
+     },
+     "4->16": {
+      "ceiling_src": 0.9894847528916929,
+      "ceiling_tgt": 0.9894847528916929,
+      "cross_raw": null,
+      "anchors_0_distmatch": null,
+      "anchors_10_ridge": 0.8738170347003155,
+      "anchors_10_ridge_draws": [
+       0.9169,
+       0.9411,
+       0.7634
+      ],
+      "anchors_50_ridge": 0.9884332281808622,
+      "anchors_50_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9863
+      ],
+      "anchors_100_ridge": 0.9884332281808622,
+      "anchors_100_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9863
+      ],
+      "anchors_500_ridge": 0.9894847528916929,
+      "anchors_500_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_all_ridge": 0.9894847528916929,
+      "anchors_all_ridge_draws": [
+       0.9895
+      ],
+      "layer_src": 4,
+      "layer_tgt": 16
+     },
+     "6->24": {
+      "ceiling_src": 0.9894847528916929,
+      "ceiling_tgt": 0.9894847528916929,
+      "cross_raw": null,
+      "anchors_0_distmatch": null,
+      "anchors_10_ridge": 0.9894847528916929,
+      "anchors_10_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_50_ridge": 0.9884332281808622,
+      "anchors_50_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9863
+      ],
+      "anchors_100_ridge": 0.9884332281808622,
+      "anchors_100_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9863
+      ],
+      "anchors_500_ridge": 0.9894847528916929,
+      "anchors_500_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_all_ridge": 0.9894847528916929,
+      "anchors_all_ridge_draws": [
+       0.9895
+      ],
+      "layer_src": 6,
+      "layer_tgt": 24
+     }
+    }
+   },
+   "sentiment": {
+    "n": 2872,
+    "n_train": 2010,
+    "n_test": 862,
+    "layers": {
+     "0->0": {
+      "ceiling_src": 0.5614849187935035,
+      "ceiling_tgt": 0.5649651972157773,
+      "cross_raw": null,
+      "anchors_0_distmatch": null,
+      "anchors_10_ridge": 0.5317092034029388,
+      "anchors_10_ridge_draws": [
+       0.5383,
+       0.5383,
+       0.5186
+      ],
+      "anchors_50_ridge": 0.5378963650425367,
+      "anchors_50_ridge_draws": [
+       0.5383,
+       0.5383,
+       0.5371
+      ],
+      "anchors_100_ridge": 0.5382830626450116,
+      "anchors_100_ridge_draws": [
+       0.5383,
+       0.5394,
+       0.5371
+      ],
+      "anchors_500_ridge": 0.5398298530549112,
+      "anchors_500_ridge_draws": [
+       0.5383,
+       0.5394,
+       0.5418
+      ],
+      "anchors_all_ridge": 0.5522041763341067,
+      "anchors_all_ridge_draws": [
+       0.5522
+      ],
+      "layer_src": 0,
+      "layer_tgt": 0
+     },
+     "2->8": {
+      "ceiling_src": 0.6415313225058005,
+      "ceiling_tgt": 0.7436194895591647,
+      "cross_raw": null,
+      "anchors_0_distmatch": null,
+      "anchors_10_ridge": 0.5537509667440061,
+      "anchors_10_ridge_draws": [
+       0.558,
+       0.5244,
+       0.5789
+      ],
+      "anchors_50_ridge": 0.6140757927300851,
+      "anchors_50_ridge_draws": [
+       0.5812,
+       0.6357,
+       0.6253
+      ],
+      "anchors_100_ridge": 0.6813611755607115,
+      "anchors_100_ridge_draws": [
+       0.6589,
+       0.6891,
+       0.6961
+      ],
+      "anchors_500_ridge": 0.6863882443928847,
+      "anchors_500_ridge_draws": [
+       0.6868,
+       0.6903,
+       0.6821
+      ],
+      "anchors_all_ridge": 0.6995359628770301,
+      "anchors_all_ridge_draws": [
+       0.6995
+      ],
+      "layer_src": 2,
+      "layer_tgt": 8
+     },
+     "4->16": {
+      "ceiling_src": 0.6786542923433875,
+      "ceiling_tgt": 0.7610208816705336,
+      "cross_raw": null,
+      "anchors_0_distmatch": null,
+      "anchors_10_ridge": 0.5645784996133023,
+      "anchors_10_ridge_draws": [
+       0.5824,
+       0.5673,
+       0.5441
+      ],
+      "anchors_50_ridge": 0.6593194122196442,
+      "anchors_50_ridge_draws": [
+       0.6148,
+       0.6705,
+       0.6926
+      ],
+      "anchors_100_ridge": 0.691028615622583,
+      "anchors_100_ridge_draws": [
+       0.6392,
+       0.7169,
+       0.7169
+      ],
+      "anchors_500_ridge": 0.7412993039443155,
+      "anchors_500_ridge_draws": [
+       0.7355,
+       0.7297,
+       0.7587
+      ],
+      "anchors_all_ridge": 0.7470997679814385,
+      "anchors_all_ridge_draws": [
+       0.7471
+      ],
+      "layer_src": 4,
+      "layer_tgt": 16
+     },
+     "6->24": {
+      "ceiling_src": 0.6728538283062645,
+      "ceiling_tgt": 0.7761020881670534,
+      "cross_raw": null,
+      "anchors_0_distmatch": null,
+      "anchors_10_ridge": 0.5641918020108275,
+      "anchors_10_ridge_draws": [
+       0.5557,
+       0.5742,
+       0.5626
+      ],
+      "anchors_50_ridge": 0.6558391337973705,
+      "anchors_50_ridge_draws": [
+       0.6427,
+       0.6682,
+       0.6566
+      ],
+      "anchors_100_ridge": 0.7072699149265275,
+      "anchors_100_ridge_draws": [
+       0.6937,
+       0.7146,
+       0.7135
+      ],
+      "anchors_500_ridge": 0.722737819025522,
+      "anchors_500_ridge_draws": [
+       0.7297,
+       0.7135,
+       0.7251
+      ],
+      "anchors_all_ridge": 0.7296983758700696,
+      "anchors_all_ridge_draws": [
+       0.7297
+      ],
+      "layer_src": 6,
+      "layer_tgt": 24
+     }
+    }
+   }
+  },
+  "pythia-410m->pythia-70m": {
+   "animal_identity": {
+    "n": 1462,
+    "n_train": 1166,
+    "n_test": 296,
+    "layers": {
+     "0->0": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": null,
+      "anchors_0_distmatch": null,
+      "anchors_10_ridge": 0.3795045045045045,
+      "anchors_10_ridge_draws": [
+       0.6486,
+       0.1655,
+       0.3243
+      ],
+      "anchors_50_ridge": 0.884009009009009,
+      "anchors_50_ridge_draws": [
+       1.0,
+       0.8007,
+       0.8514
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "layer_src": 0,
+      "layer_tgt": 0
+     },
+     "8->2": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": null,
+      "anchors_0_distmatch": null,
+      "anchors_10_ridge": 0.8727477477477477,
+      "anchors_10_ridge_draws": [
+       1.0,
+       0.8176,
+       0.8007
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "layer_src": 8,
+      "layer_tgt": 2
+     },
+     "16->4": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": null,
+      "anchors_0_distmatch": null,
+      "anchors_10_ridge": 0.8457207207207208,
+      "anchors_10_ridge_draws": [
+       1.0,
+       0.7838,
+       0.7534
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "layer_src": 16,
+      "layer_tgt": 4
+     },
+     "24->6": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": null,
+      "anchors_0_distmatch": null,
+      "anchors_10_ridge": 0.8355855855855857,
+      "anchors_10_ridge_draws": [
+       1.0,
+       0.7061,
+       0.8007
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "layer_src": 24,
+      "layer_tgt": 6
+     }
+    }
+   },
+   "colour": {
+    "n": 4200,
+    "n_train": 3249,
+    "n_test": 951,
+    "layers": {
+     "0->0": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": null,
+      "anchors_0_distmatch": null,
+      "anchors_10_ridge": 0.16754293725902558,
+      "anchors_10_ridge_draws": [
+       0.1588,
+       0.1651,
+       0.1788
+      ],
+      "anchors_50_ridge": 0.8398177357167893,
+      "anchors_50_ridge_draws": [
+       0.8391,
+       0.8391,
+       0.8412
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "layer_src": 0,
+      "layer_tgt": 0
+     },
+     "8->2": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": null,
+      "anchors_0_distmatch": null,
+      "anchors_10_ridge": 0.7837364178058185,
+      "anchors_10_ridge_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "layer_src": 8,
+      "layer_tgt": 2
+     },
+     "16->4": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": null,
+      "anchors_0_distmatch": null,
+      "anchors_10_ridge": 0.7837364178058185,
+      "anchors_10_ridge_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "layer_src": 16,
+      "layer_tgt": 4
+     },
+     "24->6": {
+      "ceiling_src": 1.0,
+      "ceiling_tgt": 1.0,
+      "cross_raw": null,
+      "anchors_0_distmatch": null,
+      "anchors_10_ridge": 0.7837364178058185,
+      "anchors_10_ridge_draws": [
+       0.8391,
+       0.8391,
+       0.673
+      ],
+      "anchors_50_ridge": 1.0,
+      "anchors_50_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_100_ridge": 1.0,
+      "anchors_100_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_500_ridge": 1.0,
+      "anchors_500_ridge_draws": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "anchors_all_ridge": 1.0,
+      "anchors_all_ridge_draws": [
+       1.0
+      ],
+      "layer_src": 24,
+      "layer_tgt": 6
+     }
+    }
+   },
+   "number": {
+    "n": 4200,
+    "n_train": 3249,
+    "n_test": 951,
+    "layers": {
+     "0->0": {
+      "ceiling_src": 0.9894847528916929,
+      "ceiling_tgt": 0.9894847528916929,
+      "cross_raw": null,
+      "anchors_0_distmatch": null,
+      "anchors_10_ridge": 0.596565019277953,
+      "anchors_10_ridge_draws": [
+       0.5973,
+       0.5973,
+       0.5952
+      ],
+      "anchors_50_ridge": 0.7500876270592359,
+      "anchors_50_ridge_draws": [
+       0.7108,
+       0.8265,
+       0.7129
+      ],
+      "anchors_100_ridge": 0.9856291622853136,
+      "anchors_100_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9779
+      ],
+      "anchors_500_ridge": 0.9894847528916929,
+      "anchors_500_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_all_ridge": 0.9894847528916929,
+      "anchors_all_ridge_draws": [
+       0.9895
+      ],
+      "layer_src": 0,
+      "layer_tgt": 0
+     },
+     "8->2": {
+      "ceiling_src": 0.9894847528916929,
+      "ceiling_tgt": 0.9894847528916929,
+      "cross_raw": null,
+      "anchors_0_distmatch": null,
+      "anchors_10_ridge": 0.9320014020329478,
+      "anchors_10_ridge_draws": [
+       0.9306,
+       0.9495,
+       0.9159
+      ],
+      "anchors_50_ridge": 0.9894847528916929,
+      "anchors_50_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_100_ridge": 0.9894847528916929,
+      "anchors_100_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_ridge": 0.9894847528916929,
+      "anchors_500_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_all_ridge": 0.9894847528916929,
+      "anchors_all_ridge_draws": [
+       0.9895
+      ],
+      "layer_src": 8,
+      "layer_tgt": 2
+     },
+     "16->4": {
+      "ceiling_src": 0.9894847528916929,
+      "ceiling_tgt": 0.9894847528916929,
+      "cross_raw": null,
+      "anchors_0_distmatch": null,
+      "anchors_10_ridge": 0.961794602173151,
+      "anchors_10_ridge_draws": [
+       0.9895,
+       0.9706,
+       0.9253
+      ],
+      "anchors_50_ridge": 0.9856291622853136,
+      "anchors_50_ridge_draws": [
+       0.9779,
+       0.9895,
+       0.9895
+      ],
+      "anchors_100_ridge": 0.9831756046267087,
+      "anchors_100_ridge_draws": [
+       0.9706,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_ridge": 0.9894847528916929,
+      "anchors_500_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_all_ridge": 0.9894847528916929,
+      "anchors_all_ridge_draws": [
+       0.9895
+      ],
+      "layer_src": 16,
+      "layer_tgt": 4
+     },
+     "24->6": {
+      "ceiling_src": 0.9894847528916929,
+      "ceiling_tgt": 0.9894847528916929,
+      "cross_raw": null,
+      "anchors_0_distmatch": null,
+      "anchors_10_ridge": 0.9870311952330879,
+      "anchors_10_ridge_draws": [
+       0.9895,
+       0.9821,
+       0.9895
+      ],
+      "anchors_50_ridge": 0.9870311952330879,
+      "anchors_50_ridge_draws": [
+       0.9821,
+       0.9895,
+       0.9895
+      ],
+      "anchors_100_ridge": 0.9870311952330879,
+      "anchors_100_ridge_draws": [
+       0.9821,
+       0.9895,
+       0.9895
+      ],
+      "anchors_500_ridge": 0.9894847528916929,
+      "anchors_500_ridge_draws": [
+       0.9895,
+       0.9895,
+       0.9895
+      ],
+      "anchors_all_ridge": 0.9894847528916929,
+      "anchors_all_ridge_draws": [
+       0.9895
+      ],
+      "layer_src": 24,
+      "layer_tgt": 6
+     }
+    }
+   },
+   "sentiment": {
+    "n": 2872,
+    "n_train": 2010,
+    "n_test": 862,
+    "layers": {
+     "0->0": {
+      "ceiling_src": 0.5649651972157773,
+      "ceiling_tgt": 0.5614849187935035,
+      "cross_raw": null,
+      "anchors_0_distmatch": null,
+      "anchors_10_ridge": 0.5382830626450116,
+      "anchors_10_ridge_draws": [
+       0.5383,
+       0.5383,
+       0.5383
+      ],
+      "anchors_50_ridge": 0.5382830626450116,
+      "anchors_50_ridge_draws": [
+       0.5383,
+       0.5383,
+       0.5383
+      ],
+      "anchors_100_ridge": 0.5382830626450116,
+      "anchors_100_ridge_draws": [
+       0.5383,
+       0.5383,
+       0.5383
+      ],
+      "anchors_500_ridge": 0.5386697602474865,
+      "anchors_500_ridge_draws": [
+       0.5383,
+       0.5394,
+       0.5383
+      ],
+      "anchors_all_ridge": 0.5568445475638051,
+      "anchors_all_ridge_draws": [
+       0.5568
+      ],
+      "layer_src": 0,
+      "layer_tgt": 0
+     },
+     "8->2": {
+      "ceiling_src": 0.7436194895591647,
+      "ceiling_tgt": 0.6415313225058005,
+      "cross_raw": null,
+      "anchors_0_distmatch": null,
+      "anchors_10_ridge": 0.5320959010054137,
+      "anchors_10_ridge_draws": [
+       0.5209,
+       0.5046,
+       0.5708
+      ],
+      "anchors_50_ridge": 0.5808197989172467,
+      "anchors_50_ridge_draws": [
+       0.58,
+       0.5986,
+       0.5638
+      ],
+      "anchors_100_ridge": 0.6044083526682135,
+      "anchors_100_ridge_draws": [
+       0.6021,
+       0.6125,
+       0.5986
+      ],
+      "anchors_500_ridge": 0.6376643464810519,
+      "anchors_500_ridge_draws": [
+       0.6485,
+       0.6288,
+       0.6357
+      ],
+      "anchors_all_ridge": 0.685614849187935,
+      "anchors_all_ridge_draws": [
+       0.6856
+      ],
+      "layer_src": 8,
+      "layer_tgt": 2
+     },
+     "16->4": {
+      "ceiling_src": 0.7610208816705336,
+      "ceiling_tgt": 0.6786542923433875,
+      "cross_raw": null,
+      "anchors_0_distmatch": null,
+      "anchors_10_ridge": 0.5556844547563805,
+      "anchors_10_ridge_draws": [
+       0.5441,
+       0.5104,
+       0.6125
+      ],
+      "anchors_50_ridge": 0.619489559164733,
+      "anchors_50_ridge_draws": [
+       0.6439,
+       0.6195,
+       0.5951
+      ],
+      "anchors_100_ridge": 0.6330239752513535,
+      "anchors_100_ridge_draws": [
+       0.6102,
+       0.6473,
+       0.6415
+      ],
+      "anchors_500_ridge": 0.6809744779582366,
+      "anchors_500_ridge_draws": [
+       0.6647,
+       0.7042,
+       0.674
+      ],
+      "anchors_all_ridge": 0.7064965197215777,
+      "anchors_all_ridge_draws": [
+       0.7065
+      ],
+      "layer_src": 16,
+      "layer_tgt": 4
+     },
+     "24->6": {
+      "ceiling_src": 0.7761020881670534,
+      "ceiling_tgt": 0.6728538283062645,
+      "cross_raw": null,
+      "anchors_0_distmatch": null,
+      "anchors_10_ridge": 0.5433101314771848,
+      "anchors_10_ridge_draws": [
+       0.5244,
+       0.4988,
+       0.6067
+      ],
+      "anchors_50_ridge": 0.5974477958236659,
+      "anchors_50_ridge_draws": [
+       0.5905,
+       0.609,
+       0.5928
+      ],
+      "anchors_100_ridge": 0.6384377416860015,
+      "anchors_100_ridge_draws": [
+       0.6241,
+       0.645,
+       0.6462
+      ],
+      "anchors_500_ridge": 0.6136890951276102,
+      "anchors_500_ridge_draws": [
+       0.5905,
+       0.6404,
+       0.6102
+      ],
+      "anchors_all_ridge": 0.6867749419953596,
+      "anchors_all_ridge_draws": [
+       0.6868
+      ],
+      "layer_src": 24,
+      "layer_tgt": 6
+     }
+    }
+   }
+  }
+ }
+}

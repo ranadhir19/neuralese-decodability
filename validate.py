@@ -331,6 +331,104 @@ close3("P3 trained-SAE recovery (control, n=384) = 0.166 (manuscript 5.7)",
 close3("P3 ridge ceiling on real representations (n=384) = 0.793 (manuscript 5.7)",
        ora["real_n384_ridge_ceiling_L6_mean"], 0.793)
 
+# ------------------------------------------------- E2 delta leg (P2, 5.3)
+# Follow-on leg (LEGS_P2DELTA_BREADTH_2026-12-11): delta measured on three
+# pairs; two-term law fitted per cell; verdicts T1-T5 as pre-registered.
+_dv = load("e2_delta_values.json")
+_dc = load("e2_delta_curves.json")
+_df = load("e2_delta_fits.json")
+
+
+def _pair_mean_delta(pair):
+    vals = [c["delta_D5"] for dn in _dv[pair].values()
+            for cn in dn.values() for c in cn["layers"].values()]
+    return sum(vals) / len(vals)
+
+
+for _p, _stated in [("i", 0.047), ("ii", 0.174), ("iii", 0.044)]:
+    close3(f"E2-delta pair ({_p}) mean delta (D5) = {_stated:.3f} "
+           f"(manuscript 5.3)", _pair_mean_delta(_p), _stated)
+for _p, _stated in [("i", 0.000), ("ii", 0.009), ("iii", 0.004)]:
+    close3(f"E2-delta pair ({_p}) mean fitted kappa = {_stated:.3f} "
+           f"(manuscript 5.3/6.2)", _df["by_pair"][_p]["mean_kappa_all"],
+           _stated)
+close3("E2-delta Spearman rho(delta, kappa) = 0.348 (manuscript 5.3)",
+       _df["T1"]["spearman_rho"], 0.348)
+check("E2-delta Spearman one-sided p < 0.001 (manuscript 5.3: 3e-5)",
+      _df["T1"]["p_one_sided"] < 0.001,
+      f"p = {_df['T1']['p_one_sided']:.2e}")
+check("E2-delta K-C ordering clause fails (manuscript 5.3/6.2): "
+      "delta order != kappa order",
+      _df["T1"]["ordering_match"] is False,
+      f"by delta {_df['T1']['pair_order_by_delta']}; "
+      f"by kappa {_df['T1']['pair_order_by_kappa']}")
+check("E2-delta T2 kappa(0)=0: pair (i) mean kappa <= 0.02 (manuscript 5.3)",
+      _df["T2"]["pass"] is True and _df["by_pair"]["i"]["mean_kappa_all"]
+      <= 0.02, f"mean kappa = {_df['by_pair']['i']['mean_kappa_all']:.5f}")
+check("E2-delta T3 prediction (1): pair (i) >= 90% of ceiling by 500 "
+      "anchors (manuscript 5.3: 99.8%)",
+      _df["T3"]["pass"] is True and _df["T3"]["mean_ratio_500"] >= 0.99,
+      f"ratio = {_df['T3']['mean_ratio_500']:.4f}")
+check("E2-delta T4 prediction (2) falsified: pair (iii) mean kappa < 0.10 "
+      "(manuscript 5.3: 0.004)",
+      _df["T4"]["pass"] is False and _df["by_pair"]["iii"]["mean_kappa_all"]
+      < 0.01, f"mean kappa = {_df['by_pair']['iii']['mean_kappa_all']:.4f}")
+_senti_ii = [c["kappa"] for c in _df["cells"] if c["pair"] == "ii"
+             and c["concept"] == "sentiment"]
+close3("E2-delta pair (ii) sentiment mean kappa = 0.035 (manuscript 5.3)",
+       sum(_senti_ii) / len(_senti_ii), 0.035)
+check("E2-delta P2(a) kill line does not fire (manuscript 6.2)",
+      _df["P2a_kill_line"]["kill_line_fires"] is False,
+      f"ratio = {_df['P2a_kill_line']['ratio_all_overall']:.3f}")
+check("E2-delta T5: exactly 6 P2(b) kill-line cells, all ceiling-saturated "
+      "(manuscript 5.3/6.2)",
+      _df["T5"]["n_kill_cells"] == 6 and all(
+          k["distmatch"] >= 0.98 for k in _df["T5"]["kill_cells"]),
+      f"cells = {_df['T5']['n_kill_cells']}")
+
+# --------------------------------------- E5 trained-encoder arm (P5, 5.5)
+_enc = load("e5_lpn_encoder.json")
+_ctl = load("e5_lpn.json")
+check("E5-enc inverse readout bit-accuracy = 1.000 in all 12 cells "
+      "(manuscript 5.5)",
+      len(_enc["cells"]) == 12 and all(
+          abs(c["recon_bit_acc_inv"] - 1.0) < 1e-9
+          for c in _enc["cells"].values()),
+      f"cells = {len(_enc['cells'])}")
+close3("E5-enc trained-head reconstruction minimum = 0.527 "
+       "(manuscript 5.5: 0.53-0.68)",
+       min(c["recon_bit_acc"] for c in _enc["cells"].values()), 0.527)
+close3("E5-enc trained-head reconstruction maximum = 0.675 "
+       "(manuscript 5.5: 0.53-0.68)",
+       max(c["recon_bit_acc"] for c in _enc["cells"].values()), 0.675)
+check("E5-enc aux concept from h >= 0.95 in all 12 cells (manuscript 5.5: "
+      "0.988-1.000)",
+      all(c["aux_logreg_h"] >= 0.95 for c in _enc["cells"].values()),
+      f"min = {min(c['aux_logreg_h'] for c in _enc['cells'].values()):.3f}")
+for _k in ["n16_eta0.125", "n24_eta0.125", "n32_eta0.125", "n40_eta0.125",
+           "n16_eta0.05", "n32_eta0.05", "n16_eta0.25", "n32_eta0.25"]:
+    check(f"E5-enc reference-through-encoder = control at {_k} "
+          f"(manuscript 5.5)",
+          abs(_enc["cells"][_k]["ref_recovery_recon"]
+              - _ctl["cells"][_k]["ref_recovery"]) < 1e-9,
+          f"enc = {_enc['cells'][_k]['ref_recovery_recon']:.3f}; "
+          f"ctl = {_ctl['cells'][_k]['ref_recovery']:.3f}")
+_c48 = _enc["cells"]["n48_eta0.125"]
+check("E5-enc prediction (1) at n=48, eta=0.125: all advantages < 2pp "
+      "(manuscript 5.5)",
+      all(abs(_c48[f] - 0.5) < 0.02
+          for f in ("logreg_h", "mlp_h", "readout_h")),
+      f"advs = {[round(_c48[f] - 0.5, 3) for f in ('logreg_h', 'mlp_h', 'readout_h')]}")
+_c64 = _enc["cells"]["n64_eta0.125"]
+check("E5-enc kill line does not fire at n=64, eta=0.125: max advantage "
+      "< 10pp (manuscript 5.5: +4.4pp)",
+      max(_c64[f] - 0.5 for f in ("logreg_h", "mlp_h", "readout_h")) < 0.10,
+      f"max adv = {max(_c64[f] - 0.5 for f in ('logreg_h', 'mlp_h', 'readout_h')):.3f}")
+_maxadv = max(c[f] - 0.5 for c in _enc["cells"].values()
+              for f in ("logreg_h", "mlp_h", "readout_h"))
+check("E5-enc no decoder exceeds +5pp advantage in any cell (manuscript "
+      "5.5/6.1)", _maxadv <= 0.05, f"max adv = {_maxadv:.3f}")
+
 # ------------------------------------------------------------------ report
 fails = 0
 for name, ok, detail in CHECKS:
